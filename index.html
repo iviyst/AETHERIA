@@ -68,8 +68,7 @@
 <canvas id="motes"></canvas>
 
 <header class="hero">
-  <img class="poster" src="media/village.jpg" alt="">
-  <video id="heroVideo" autoplay muted loop playsinline poster="media/village.jpg" src="media/hero.mp4"></video>
+  <img class="poster" src="media/shot-vista.jpg" alt="Aetheria — the Enchanted Meadows, in game">
   <p class="rune">✦ A living fantasy world ✦</p>
   <h1 class="title">AETHERIA</h1>
   <p class="tag">Villages that live. Creatures that remember you. Bosses the size of hills.<br>And a world that is never the same twice.</p>
@@ -115,8 +114,6 @@
     <h2>World bosses</h2>
     <p class="lede">Ten giants, each bound to a lair in its own land. They do not wander. They wait.</p>
     <div class="rule"></div>
-    <img class="wide" src="media/bosses.jpg" alt="The world bosses of Aetheria">
-    <div style="height:16px"></div>
     <div class="bosses" id="bossGrid"></div>
   </section>
 
@@ -125,15 +122,16 @@
     <p class="lede">Real screens from the game itself, and the paintings that dreamed it. Tap any picture to see it large.</p>
     <div class="rule"></div>
     <div class="gallery">
+      <figure><img src="media/shot-vista.jpg" alt="The Enchanted Meadows"><figcaption>The Enchanted Meadows — in game, first person</figcaption></figure>
+      <figure><img src="media/shot-hero.jpg" alt="A player in the meadows"><figcaption>Third person, spear in hand, floating isles above</figcaption></figure>
+      <figure><img src="media/shot-shovel.jpg" alt="First person with a shovel"><figcaption>Every tool in its own hand — the river country</figcaption></figure>
+      <figure><img src="media/shot-chop.jpg" alt="Chopping wood"><figcaption>Work begins with your bare hands and a tree</figcaption></figure>
+      <figure><img src="media/shot-knight.jpg" alt="A knight in aether armour"><figcaption>The Aether Knight, worn over your own character</figcaption></figure>
+      <figure><img src="media/shot-character.jpg" alt="Your character from every side"><figcaption>Your character, front, side and back — and in armour</figcaption></figure>
       <figure><img src="media/fox.png" alt="An Ember Fox"><figcaption>Foxy, an Ember Fox — every creature is its own individual</figcaption></figure>
       <figure><img src="media/shot-worlds.jpg" alt="Your worlds"><figcaption>Your worlds, kept safe between visits</figcaption></figure>
       <figure><img src="media/shot-newworld.jpg" alt="New world"><figcaption>Six ways to play, from Peaceful to Extreme Survival</figcaption></figure>
       <figure><img src="media/shot-addons.jpg" alt="Add-ons"><figcaption>Add-ons bring new lands, creatures and things</figcaption></figure>
-      <figure><img src="media/village.jpg" alt="A fishing village"><figcaption>The fishing villages of the Tides</figcaption></figure>
-      <figure><img src="media/underwater.jpg" alt="Under the sea"><figcaption>A whole world under the water</figcaption></figure>
-      <figure><img src="media/workday.jpg" alt="Villagers at work"><figcaption>A village at work — everyone has a trade</figcaption></figure>
-      <figure><img src="media/villagers.jpg" alt="Villagers"><figcaption>Villagers: born, raised, grown old — no two alike</figcaption></figure>
-      <figure><img src="media/forgeheart.jpg" alt="The Forgeheart"><figcaption>The Forgeheart, from every side</figcaption></figure>
       <figure><img src="media/shot-howto.jpg" alt="How to play"><figcaption>Start with your bare hands. The journal keeps your goals</figcaption></figure>
     </div>
   </section>
@@ -167,20 +165,17 @@
     for (let i = 0; i < 42; i++) P.push({ x: Math.random(), y: Math.random(), r: 0.8 + Math.random() * 1.8, s: 0.0004 + Math.random() * 0.0011, o: Math.random() * 6.28, hue: Math.random() < 0.7 ? '240,208,96' : '127,231,255' });
     const tick = (t) => { x.clearRect(0, 0, W, H); for (const p of P) { p.y -= p.s; p.x += Math.sin(t / 2400 + p.o) * 0.00022; if (p.y < -0.02) { p.y = 1.02; p.x = Math.random(); } const a = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t / 900 + p.o * 3)); x.beginPath(); x.arc(p.x * W, p.y * H, p.r, 0, 6.29); x.fillStyle = `rgba(${p.hue},${a})`; x.shadowColor = `rgba(${p.hue},0.9)`; x.shadowBlur = 9; x.fill(); } requestAnimationFrame(tick); }; requestAnimationFrame(tick); })();
 
-  // ── hero video: soften the loop point with a breath of the poster ──
-  (() => { const v = document.getElementById('heroVideo'); v.addEventListener('timeupdate', () => { if (v.duration && v.currentTime > v.duration - 1.0) v.style.opacity = '0.25'; else if (v.currentTime < 1.2) v.style.opacity = '1'; }); })();
-
   // ── the interactive world ──
   const REALMS = [
-    { id: 'villages', tab: 'Living villages', img: 'media/workday.jpg', h: 'Villages that live their own lives', p: 'Every settlement in Aetheria is a small society. Villagers are born, grow up day by day, take a trade, fall into moods, remember how you treated them — and talk to you, start conversations, ask favours and trade at their shops.', ul: ['Children grow: child, teen, adult, elder — and look like their parents', 'Shops, a pet shop, barter, a daily economy that really ticks', 'Leaders, a night watch, fines and wanted levels — the law is alive too', 'Raiders come at night. The village defends itself. It can never be destroyed'] },
+    { id: 'villages', tab: 'Living villages', img: 'media/shot-vista.jpg', h: 'Villages that live their own lives', p: 'Every settlement in Aetheria is a small society. Villagers are born, grow up day by day, take a trade, fall into moods, remember how you treated them — and talk to you, start conversations, ask favours and trade at their shops.', ul: ['Children grow: child, teen, adult, elder — and look like their parents', 'Shops, a pet shop, barter, a daily economy that really ticks', 'Leaders, a night watch, fines and wanted levels — the law is alive too', 'Raiders come at night. The village defends itself. It can never be destroyed'] },
     { id: 'creatures', tab: 'Creatures & taming', img: 'media/fox.png', h: 'Sixty kinds of creature, every one an individual', p: 'No two animals in Aetheria are the same creature twice. Size, coat, horns, temperament and gifts are inherited and mixed; babies grow; companions learn and level. Discover a kind and its page opens in your Taming Guide — what it eats, how to win it, what it can do, how its young inherit.', ul: ['Tame with the right gifts; ride the great ones; set them to gather', 'Bloodlines: parents pass their looks and bent to their young', 'Mutations — albino, midnight, golden, luminous', 'Every voice is its own: pitched by the animal\u2019s true size and age'] },
-    { id: 'bosses2', tab: 'World bosses', img: 'media/forgeheart.jpg', h: 'Ten giants, each waiting in its own lair', p: 'Scattered across the lands stand rings of stone and crystal: the lairs of the world bosses. Each is bound to its home and fights in three deepening phases, with a weakness to learn and relics to win. Drag one too far and it breaks off, returns, and heals — they are not stupid, and they are not fair.', ul: ['Always full detail, boss bar and battle music while engaged', 'Roars with real echo for the true giants — heard 170 metres off', 'Felled bosses return after their days; your fame remembers every one'] },
+    { id: 'bosses2', tab: 'World bosses', img: '', h: 'Ten giants, each waiting in its own lair', p: 'Scattered across the lands stand rings of stone and crystal: the lairs of the world bosses. Each is bound to its home and fights in three deepening phases, with a weakness to learn and relics to win. Drag one too far and it breaks off, returns, and heals — they are not stupid, and they are not fair.', ul: ['Always full detail, boss bar and battle music while engaged', 'Roars with real echo for the true giants — heard 170 metres off', 'Felled bosses return after their days; your fame remembers every one'] },
     { id: 'building', tab: 'Building & plans', img: 'media/shot-newworld.jpg', h: 'Build free — or place a home from a plan', p: 'Shape the world block by block if you like. Or open the plan book: cottages, a longhouse, a farmstead, a market stall, a watchtower — gather the pieces, set the plan down, and the ground itself rises and settles to meet it, with no floating edges.', ul: ['Free building stays exactly as free as ever', 'Plans are ordinary pieces — extend them however you wish', 'Ground forming levels the plot and blends a gentle apron around it'] },
-    { id: 'tides', tab: 'The Tides', img: 'media/underwater.jpg', h: 'Fishing villages, harbours and the world below', p: 'On the coasts, villages turn their faces to the sea: docks, a lighthouse, the day\u2019s catch coming in. Below the surface lies a second world — reefs, turtles, manta rays, glow jellies, and things with teeth.', ul: ['Coastal settlements with docks and fisher families', 'Nine sea species woven into the living world', 'The Tides add-on pack: coral shallows, tide coasts, pearls and more'] },
-    { id: 'together2', tab: 'Playing together', img: 'media/village.jpg', h: 'Your world, your friends, no server to rent', p: 'Host a game and you ARE the server. Friends join from anywhere with a six-letter code; public games are listed here and in the game. If your world uses add-ons a friend lacks, joining installs them automatically.', ul: ['Player names and levels over every head; player cards with your deeds', 'Trade face to face, send gifts, talk in text and voice', 'Hosts choose PvP or PvE, who can build, who can open chests — and can quiet or send out troublemakers', 'Chat is moderated: the worst words are starred before anyone sees them'] },
+    { id: 'tides', tab: 'The Tides', img: 'media/shot-shovel.jpg', h: 'Fishing villages, harbours and the world below', p: 'On the coasts, villages turn their faces to the sea: docks, a lighthouse, the day\u2019s catch coming in. Below the surface lies a second world — reefs, turtles, manta rays, glow jellies, and things with teeth.', ul: ['Coastal settlements with docks and fisher families', 'Nine sea species woven into the living world', 'The Tides add-on pack: coral shallows, tide coasts, pearls and more'] },
+    { id: 'together2', tab: 'Playing together', img: 'media/shot-hero.jpg', h: 'Your world, your friends, no server to rent', p: 'Host a game and you ARE the server. Friends join from anywhere with a six-letter code; public games are listed here and in the game. If your world uses add-ons a friend lacks, joining installs them automatically.', ul: ['Player names and levels over every head; player cards with your deeds', 'Trade face to face, send gifts, talk in text and voice', 'Hosts choose PvP or PvE, who can build, who can open chests — and can quiet or send out troublemakers', 'Chat is moderated: the worst words are starred before anyone sees them'] },
   ];
   const tabs = document.getElementById('tabs'), realm = document.getElementById('realm');
-  const showRealm = (r) => { realm.innerHTML = `<img src="${r.img}" alt=""><div class="txt"><h3>${r.h}</h3><p>${r.p}</p><ul>${r.ul.map((li) => `<li>${li}</li>`).join('')}</ul></div>`; for (const b of tabs.children) b.classList.toggle('on', b.dataset.id === r.id); };
+  const showRealm = (r) => { realm.innerHTML = `${r.img ? `<img src="${r.img}" alt="">` : ''}<div class="txt"><h3>${r.h}</h3><p>${r.p}</p><ul>${r.ul.map((li) => `<li>${li}</li>`).join('')}</ul></div>`; for (const b of tabs.children) b.classList.toggle('on', b.dataset.id === r.id); };
   for (const r of REALMS) { const b = document.createElement('button'); b.className = 'tab'; b.dataset.id = r.id; b.textContent = r.tab; b.onclick = () => showRealm(r); tabs.append(b); }
   showRealm(REALMS[0]);
 
