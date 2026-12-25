@@ -1,7 +1,16 @@
 {
   "drive": "https://drive.google.com/drive/folders/1St4UgifvCIhBl3iK_Ady3ZmHitLyHCTX?usp=sharing",
-  "latest": "2.9.0",
+  "latest": "2.9.1",
   "updates": [
+    {
+      "v": "2.9.1",
+      "date": "2026-12-25",
+      "notes": [
+        "Crafting fixed: every station works its own queue at the same time — the furnace smelts while the loom weaves",
+        "What a station makes now waits inside that station for you to collect, instead of jumping into your pack. Hand crafting still goes to your pack",
+        "If a station is removed with work queued, everything you put in is given back"
+      ]
+    },
     {
       "v": "2.9.0",
       "date": "2026-12-25",
