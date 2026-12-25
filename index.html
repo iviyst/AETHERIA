@@ -1,106 +1,245 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b0d1a"><title>Aetheria — the infinite enchanted world</title>
-<meta name="description" content="Aetheria is a fantasy survival world of living villages, tameable creatures and world bosses. Play in your browser, on Windows or on Android — and play together from anywhere.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetheria — a living fantasy world</title>
+<meta name="description" content="Aetheria is a free open-world fantasy survival game: living villages, tameable creatures, world bosses, building, and online play from anywhere — in your browser, on Windows and on Android.">
 <style>
-  :root { --bg:#0b0d1a; --panel:#141830; --panel2:#1a1e3d; --gold:#c9a227; --gold2:#f0d060; --ink:#e8e4d8; --dim:#9a94a8; --cyan:#7ae0ff; }
-  * { box-sizing:border-box } body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, sans-serif }
-  a { color:var(--gold2) } .wrap { max-width:1020px; margin:0 auto; padding:0 20px }
-  header { text-align:center; padding:64px 20px 30px; background:radial-gradient(700px 320px at 50% -60px, #2a2f5e 0%, var(--bg) 70%) }
-  h1 { font:700 56px Georgia, serif; letter-spacing:.14em; margin:0; color:var(--gold2); text-shadow:0 2px 24px rgba(240,208,96,.35) }
-  header p { color:var(--dim); max-width:640px; margin:14px auto 26px }
-  .btn { display:inline-block; padding:13px 30px; border-radius:10px; border:1px solid var(--gold); background:linear-gradient(180deg,#2a2f5e,#1a1e3d); color:var(--gold2); font-weight:700; text-decoration:none; margin:4px }
-  .btn.main { background:linear-gradient(180deg,#8a6d1c,#5e4a10); color:#fff2c0 }
-  .btn:hover { filter:brightness(1.15) }
-  section { padding:34px 0 } h2 { font:700 26px Georgia, serif; color:var(--gold2); letter-spacing:.06em; margin:0 0 6px }
-  .sub { color:var(--dim); margin:0 0 18px }
-  .card { background:var(--panel); border:1px solid #2c3160; border-radius:12px; padding:16px 18px; margin:10px 0 }
-  .card b { color:#fff } .card small { color:var(--dim); display:block }
-  .row { display:flex; justify-content:space-between; gap:14px; align-items:center; flex-wrap:wrap }
-  .tag { font-size:12px; border:1px solid var(--gold); color:var(--gold2); border-radius:20px; padding:1px 9px; white-space:nowrap }
-  .tag.lock { border-color:#7a4a8a; color:#d8a0ff } .tag.ping { border-color:#3f7a4a; color:#9fe070 }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:12px }
-  .grid .card { margin:0 } ul { margin:8px 0 0; padding-left:20px } li { margin:3px 0 }
-  footer { color:var(--dim); text-align:center; padding:34px 20px 44px; font-size:14px }
-  #servers-empty { color:var(--dim) }
-</style></head>
+  :root { --gold: #f0d060; --gold2: #b8860b; --ink: #07060f; --panel: rgba(16, 13, 34, 0.88); --line: rgba(240, 208, 96, 0.4); --text: #efe9dc; --dim: #b9b3a4; --cyan: #7fe7ff; --violet: #b79aff; }
+  * { box-sizing: border-box; } html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--ink); color: var(--text); font: 17px/1.65 Georgia, 'Times New Roman', serif; overflow-x: hidden; }
+  #motes { position: fixed; inset: 0; z-index: 3; pointer-events: none; }
+  .hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 90px 20px 70px; overflow: hidden; }
+  .hero video, .hero .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .hero video { transition: opacity 0.9s ease; }
+  .hero::after { content: ''; position: absolute; inset: 0; z-index: 1; background: radial-gradient(ellipse at 50% 38%, rgba(7,6,15,0.12), rgba(7,6,15,0.66) 72%), linear-gradient(rgba(7,6,15,0.25), rgba(7,6,15,0.05) 40%, rgba(7,6,15,0.92)); }
+  .hero > * { position: relative; z-index: 2; }
+  .rune { color: var(--cyan); letter-spacing: 0.55em; font-size: 13px; text-transform: uppercase; text-shadow: 0 0 14px rgba(127,231,255,0.8); margin: 0 0 6px 0.55em; }
+  h1.title { font-size: clamp(58px, 13vw, 132px); margin: 0; line-height: 1; letter-spacing: 0.14em; font-weight: 600; background: linear-gradient(180deg, #fff7d6 20%, var(--gold) 55%, #a8742c 90%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 4px 26px rgba(240,208,96,0.35)); animation: shimmer 7s ease-in-out infinite; background-size: 100% 220%; }
+  @keyframes shimmer { 0%, 100% { background-position: 50% 0%; } 50% { background-position: 50% 55%; } }
+  .tag { font-size: clamp(18px, 2.6vw, 24px); color: #fdf6dd; max-width: 720px; margin: 18px auto 6px; text-shadow: 0 2px 14px rgba(0,0,0,0.85); font-style: italic; }
+  .sub { color: var(--dim); max-width: 640px; margin: 6px auto 0; text-shadow: 0 2px 10px rgba(0,0,0,0.9); }
+  .cta { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-top: 30px; }
+  .btn { display: inline-block; padding: 14px 30px; border-radius: 10px; border: 1px solid var(--gold); color: #1c1607; background: linear-gradient(180deg, #ffe98a, #d9a83c); font: 600 17px Georgia, serif; text-decoration: none; box-shadow: 0 0 24px rgba(240,208,96,0.35), inset 0 1px 0 #fff8; transition: transform 0.15s, box-shadow 0.15s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 0 38px rgba(240,208,96,0.55), inset 0 1px 0 #fff8; }
+  .btn.ghost { background: rgba(10, 8, 24, 0.55); color: var(--gold); backdrop-filter: blur(4px); }
+  .livebar { margin-top: 36px; display: flex; gap: 26px; flex-wrap: wrap; justify-content: center; color: #fdf6dd; text-shadow: 0 2px 8px #000; font-size: 15px; }
+  .livebar b { color: var(--gold); font-size: 19px; }
+  .pulse { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #7be495; box-shadow: 0 0 10px #7be495; animation: pulse 2s infinite; vertical-align: middle; margin-right: 6px; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  main { position: relative; z-index: 4; max-width: 1080px; margin: 0 auto; padding: 10px 20px 70px; }
+  section { margin-top: 64px; }
+  h2 { font-size: clamp(28px, 4.5vw, 38px); color: var(--gold); margin: 0 0 4px; font-weight: 600; text-shadow: 0 0 22px rgba(240,208,96,0.25); }
+  h2 + p.lede { color: var(--dim); margin: 0 0 20px; font-style: italic; }
+  .rule { height: 1px; background: linear-gradient(90deg, transparent, var(--line), transparent); margin: 0 0 22px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; backdrop-filter: blur(6px); }
+  .card h3 { margin: 0 0 10px; color: var(--gold); font-size: 20px; }
+  .game { border-top: 1px solid rgba(240,208,96,0.18); padding: 12px 0; } .game:first-of-type { border-top: 0; }
+  .game b { font-size: 18px; } .meta { color: var(--dim); font-size: 14.5px; }
+  .pill { display: inline-block; padding: 1px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; color: var(--gold); margin-left: 6px; vertical-align: 2px; }
+  .join { float: right; }
+  .deed { border-top: 1px solid rgba(240,208,96,0.14); padding: 9px 0; font-size: 15.5px; } .deed:first-of-type { border-top: 0; }
+  .deed .when { color: var(--dim); font-size: 13px; float: right; } .deed .who { color: var(--cyan); }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0; }
+  .tab { padding: 10px 18px; border-radius: 10px 10px 0 0; border: 1px solid var(--line); border-bottom: 0; background: rgba(16,13,34,0.55); color: var(--dim); font: 600 16px Georgia, serif; cursor: pointer; }
+  .tab.on { background: var(--panel); color: var(--gold); box-shadow: 0 -6px 18px rgba(240,208,96,0.12); }
+  .realm { border: 1px solid var(--line); border-radius: 0 14px 14px 14px; background: var(--panel); overflow: hidden; display: grid; grid-template-columns: 1.05fr 1fr; } @media (max-width: 760px) { .realm { grid-template-columns: 1fr; } }
+  .realm img { width: 100%; height: 100%; object-fit: cover; min-height: 260px; display: block; }
+  .realm .txt { padding: 22px 24px; } .realm h3 { margin: 0 0 8px; color: var(--gold); font-size: 24px; } .realm p { margin: 0 0 10px; }
+  .realm ul { margin: 8px 0 0; padding-left: 20px; color: var(--dim); } .realm li { margin: 4px 0; }
+  .bosses { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  .boss { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .boss h3 { margin: 0; color: #fdf6dd; font-size: 20px; } .boss .title { color: var(--violet); font-style: italic; font-size: 15px; }
+  .boss .lore { color: var(--dim); font-size: 15px; margin: 8px 0 0; } .boss .land { color: var(--cyan); font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; }
+  .wide { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+  .gallery figure { margin: 0; cursor: zoom-in; } .gallery img { width: 100%; height: 170px; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; transition: transform 0.2s; }
+  .gallery figure:hover img { transform: scale(1.025); } .gallery figcaption { color: var(--dim); font-size: 14px; margin-top: 6px; font-style: italic; }
+  #lightbox { position: fixed; inset: 0; background: rgba(4,3,10,0.92); display: none; align-items: center; justify-content: center; z-index: 40; cursor: zoom-out; } #lightbox img { max-width: 94vw; max-height: 92vh; border-radius: 10px; border: 1px solid var(--line); }
+  .upd { border-top: 1px solid rgba(240,208,96,0.18); padding: 14px 0; } .upd:first-of-type { border-top: 0; } .upd h3 { margin: 0; color: #fdf6dd; } .upd time { color: var(--dim); font-size: 14px; } .upd ul { margin: 6px 0 0; padding-left: 20px; color: var(--dim); }
+  .dl { display: flex; gap: 14px; flex-wrap: wrap; } .dl .btn { flex: 1; min-width: 220px; text-align: center; }
+  footer { text-align: center; color: var(--dim); padding: 34px 20px 44px; font-size: 14.5px; position: relative; z-index: 4; }
+  a { color: var(--cyan); }
+</style>
+</head>
 <body>
-<header>
-  <h1>AETHERIA</h1>
-  <p>The infinite enchanted world. Gather, build, tame what will have you, talk with the villagers who live there — and watch the horizon for what sleeps in the old lands.</p>
-  <a class="btn main" href="play/">▶ Play in your browser</a>
-  <a class="btn" href="#download">Download</a>
-  <a class="btn" href="#servers">Live games</a>
-  <p id="verline" style="margin-top:18px"></p>
+<canvas id="motes"></canvas>
+
+<header class="hero">
+  <img class="poster" src="media/village.jpg" alt="">
+  <video id="heroVideo" autoplay muted loop playsinline poster="media/village.jpg" src="media/hero.mp4"></video>
+  <p class="rune">✦ A living fantasy world ✦</p>
+  <h1 class="title">AETHERIA</h1>
+  <p class="tag">Villages that live. Creatures that remember you. Bosses the size of hills.<br>And a world that is never the same twice.</p>
+  <p class="sub">Free, forever. Play in your browser right now, or take the full game to Windows and Android — and play together from anywhere, with no server to pay for.</p>
+  <div class="cta">
+    <a class="btn" href="play/">▶ Play in your browser</a>
+    <a class="btn ghost" href="#download">Download the game</a>
+    <a class="btn ghost" href="#live">See who's playing</a>
+  </div>
+  <div class="livebar">
+    <span><span class="pulse"></span><b id="statGames">–</b> games live now</span>
+    <span><b id="statPlayers">–</b> players in them</span>
+    <span><b id="statDeeds">–</b> deeds on the wire</span>
+  </div>
 </header>
-<div class="wrap">
-  <section id="servers">
-    <h2>Live games</h2>
-    <p class="sub">Public online games happening right now. Join one from the game itself — Play together → Online — or tap Join and this page hands you straight in. Private games are never listed; their hosts share a six-letter code instead.</p>
-    <div id="servers"><p id="servers-empty">Looking for games…</p></div>
-  </section>
-  <section id="updates">
-    <h2>Latest updates</h2>
-    <p class="sub">Every release, newest first. The web version is always the latest; the Windows and Android versions tell you in-game when a new one is out.</p>
-    <div id="updates-list"><p class="sub">Loading…</p></div>
-  </section>
-  <section id="download">
-    <h2>Download</h2>
-    <p class="sub">Free. The Windows installer and portable build, and the Android APK, live in the game's download folder. The APK installs over the one you have and keeps your worlds.</p>
-    <div class="card row"><div><b>Windows &amp; Android downloads</b><small>Setup installer, portable Windows build and Android APK, always the latest version.</small></div><a class="btn" id="drive-link" href="https://drive.google.com/drive/folders/1St4UgifvCIhBl3iK_Ady3ZmHitLyHCTX?usp=sharing">Open the download folder</a></div>
-    <div class="grid">
-      <div class="card"><b>Play on this website</b><small>Nothing to install — the full game, in your browser. On a computer or tablet you will be offered <i>Install Aetheria</i>: that puts it on your home screen or desktop like a real app, and it keeps itself up to date. On iPhone or iPad, use Share → Add to Home Screen.</small></div>
-      <div class="card"><b>Play together, from anywhere</b><small>One player hosts; everyone else joins with a six-letter code. No server to pay for, no router settings — the games connect directly. If the host's world uses add-ons you don't have, joining installs them for you.</small></div>
-      <div class="card"><b>Your worlds are yours</b><small>Saves live on your device and carry over between versions. Nothing about your worlds is uploaded anywhere.</small></div>
+
+<main>
+  <section id="live">
+    <h2>Live right now</h2>
+    <p class="lede">Real games, hosted by real players — and the great deeds happening inside them.</p>
+    <div class="rule"></div>
+    <div class="cols">
+      <div class="card">
+        <h3>⚔ Public games</h3>
+        <div id="games"><p class="meta">Listening for games…</p></div>
+      </div>
+      <div class="card">
+        <h3>✦ The World Wire</h3>
+        <div id="deeds"><p class="meta">Deeds appear here the moment they happen in an online game — a creature discovered or tamed, a world boss felled, a kindness done.</p></div>
+      </div>
     </div>
   </section>
-</div>
-<footer>Aetheria — built by Chris, with Muse. <span id="footver"></span></footer>
+
+  <section id="world">
+    <h2>The world</h2>
+    <p class="lede">Choose a thread and pull — every part of Aetheria is woven into the rest.</p>
+    <div class="rule"></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="realm" id="realm"></div>
+  </section>
+
+  <section id="bosses">
+    <h2>World bosses</h2>
+    <p class="lede">Ten giants, each bound to a lair in its own land. They do not wander. They wait.</p>
+    <div class="rule"></div>
+    <img class="wide" src="media/bosses.jpg" alt="The world bosses of Aetheria">
+    <div style="height:16px"></div>
+    <div class="bosses" id="bossGrid"></div>
+  </section>
+
+  <section id="gallery">
+    <h2>From the game</h2>
+    <p class="lede">Real screens from the game itself, and the paintings that dreamed it. Tap any picture to see it large.</p>
+    <div class="rule"></div>
+    <div class="gallery">
+      <figure><img src="media/fox.png" alt="An Ember Fox"><figcaption>Foxy, an Ember Fox — every creature is its own individual</figcaption></figure>
+      <figure><img src="media/shot-worlds.jpg" alt="Your worlds"><figcaption>Your worlds, kept safe between visits</figcaption></figure>
+      <figure><img src="media/shot-newworld.jpg" alt="New world"><figcaption>Six ways to play, from Peaceful to Extreme Survival</figcaption></figure>
+      <figure><img src="media/shot-addons.jpg" alt="Add-ons"><figcaption>Add-ons bring new lands, creatures and things</figcaption></figure>
+      <figure><img src="media/village.jpg" alt="A fishing village"><figcaption>The fishing villages of the Tides</figcaption></figure>
+      <figure><img src="media/underwater.jpg" alt="Under the sea"><figcaption>A whole world under the water</figcaption></figure>
+      <figure><img src="media/workday.jpg" alt="Villagers at work"><figcaption>A village at work — everyone has a trade</figcaption></figure>
+      <figure><img src="media/villagers.jpg" alt="Villagers"><figcaption>Villagers: born, raised, grown old — no two alike</figcaption></figure>
+      <figure><img src="media/forgeheart.jpg" alt="The Forgeheart"><figcaption>The Forgeheart, from every side</figcaption></figure>
+      <figure><img src="media/shot-howto.jpg" alt="How to play"><figcaption>Start with your bare hands. The journal keeps your goals</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="updates">
+    <h2>Latest updates</h2>
+    <p class="lede">The game checks this page and tells its players when something new has landed.</p>
+    <div class="rule"></div>
+    <div class="card" id="updList"><p class="meta">Loading…</p></div>
+  </section>
+
+  <section id="download">
+    <h2>Download</h2>
+    <p class="lede">The same world on every screen — saves and all.</p>
+    <div class="rule"></div>
+    <div class="dl" id="dlBtns"></div>
+    <p class="meta" style="margin-top:14px">Windows asks “are you sure?” because the game is unsigned — choose <i>More info → Run anyway</i>. The Android app installs over your old one and keeps your worlds. Prefer the browser? The web version offers to install itself as an app on everything except Android — on Android, use the APK.</p>
+  </section>
+</main>
+
+<footer>Aetheria is made by Chris (iviyst) with Muse. Free, no accounts, no servers to rent — players host each other.<br>
+<a href="https://github.com/iviyst/AETHERIA">The AETHERIA repository</a> · <a href="https://github.com/iviyst/AETHERIA/releases">All releases</a></footer>
+
+<div id="lightbox"><img alt="Screenshot, large"></div>
+
 <script src="https://unpkg.com/mqtt@5/dist/mqtt.min.js"></script>
 <script>
-const $ = (s) => document.querySelector(s);
-fetch('updates.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
-  $('#verline').innerHTML = 'Now playing: <b style="color:var(--gold2)">version ' + d.latest + '</b>';
-  $('#footver').textContent = 'Version ' + d.latest + '.';
-  $('#drive-link').href = d.drive;
-  $('#updates-list').innerHTML = d.updates.map((u) => '<div class="card"><div class="row"><b>' + u.title + '</b><span class="tag">v' + u.version + ' · ' + u.date + '</span></div><ul>' + u.notes.map((n) => '<li>' + n + '</li>').join('') + '</ul></div>').join('');
-}).catch(() => { $('#updates-list').innerHTML = '<p class="sub">The update list could not be loaded.</p>'; });
+  // ── fireflies ──
+  (() => { const c = document.getElementById('motes'), x = c.getContext('2d'); let W, H, P = [];
+    const size = () => { W = c.width = innerWidth; H = c.height = innerHeight; }; size(); addEventListener('resize', size);
+    for (let i = 0; i < 42; i++) P.push({ x: Math.random(), y: Math.random(), r: 0.8 + Math.random() * 1.8, s: 0.0004 + Math.random() * 0.0011, o: Math.random() * 6.28, hue: Math.random() < 0.7 ? '240,208,96' : '127,231,255' });
+    const tick = (t) => { x.clearRect(0, 0, W, H); for (const p of P) { p.y -= p.s; p.x += Math.sin(t / 2400 + p.o) * 0.00022; if (p.y < -0.02) { p.y = 1.02; p.x = Math.random(); } const a = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t / 900 + p.o * 3)); x.beginPath(); x.arc(p.x * W, p.y * H, p.r, 0, 6.29); x.fillStyle = `rgba(${p.hue},${a})`; x.shadowColor = `rgba(${p.hue},0.9)`; x.shadowBlur = 9; x.fill(); } requestAnimationFrame(tick); }; requestAnimationFrame(tick); })();
 
-// ── the live games list: the same public directory the game itself uses ──
-const BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
-const ROOT = 'aetheria/v1', entries = new Map(), probed = new Set();
-function render() {
-  const list = [...entries.values()].filter((e) => Date.now() - e.seen < 70000).sort((a, b) => b.seen - a.seen);
-  $('#servers').innerHTML = list.length ? list.map(({ code, info, ping }) =>
-    '<div class="card row"><div><b>' + esc(info.name) + '</b>' +
-    '<small>Hosted by ' + esc(info.host) + ' · ' + info.players + ' of ' + info.max + ' players · day ' + info.day + (info.voice ? ' · voice chat' : '') + '</small>' +
-    '<small>' + esc(info.rules) + '</small>' +
-    (info.mods && info.mods.length ? '<small>Add-ons: ' + esc(info.mods.map((m) => m.name + ' ' + m.v).join(', ')) + ' — installed for you when you join</small>' : '') +
-    '</div><div>' +
-    (ping !== undefined ? '<span class="tag ping">answers in ' + ping + ' ms</span> ' : '') +
-    (info.locked ? '<span class="tag lock">password</span> ' : '<span class="tag">public</span> ') +
-    '<a class="btn" href="play/#/join/' + code + '">Join</a></div></div>').join('')
-    : '<p id="servers-empty">No public games are listed right now. Host one from the game — Play together → Online — and it will appear here.</p>';
-}
-const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-function connectBroker(i) {
-  const c = mqtt.connect(BROKERS[i % BROKERS.length], { clientId: 'aetheria-site-' + Math.random().toString(36).slice(2, 10), reconnectPeriod: 5000, connectTimeout: 12000 });
-  let up = false;
-  c.on('connect', () => { up = true; c.subscribe(ROOT + '/lobbies/+'); });
-  c.on('error', () => { if (!up) { try { c.end(true); } catch (e) {} connectBroker(i + 1); } });
-  setTimeout(() => { if (!up) { try { c.end(true); } catch (e) {} connectBroker(i + 1); } }, 14000);
-  c.on('message', (topic, payload) => {
-    if (topic.startsWith(ROOT + '/lobbies/')) { const code = topic.slice(ROOT.length + 9), text = payload.toString();
-      if (!text) entries.delete(code); else { try { const info = JSON.parse(text); entries.set(code, { code, info, seen: Date.now(), ping: entries.get(code)?.ping }); } catch (e) {} }
-      render();
-      if (!probed.has(code)) { probed.add(code); const n = Math.random().toString(36).slice(2, 10), t0 = Date.now();
-        c.subscribe(ROOT + '/pong/' + n); c.publish(ROOT + '/probe/' + code, JSON.stringify({ n }));
-        const h = (t2) => { if (t2 === ROOT + '/pong/' + n) { const e = entries.get(code); if (e) { e.ping = Date.now() - t0; render(); } c.removeListener('message', h); } };
-        c.on('message', h); setTimeout(() => c.removeListener('message', h), 8000); }
-      return; }
-  });
-}
-if (window.mqtt) connectBroker(0); else $('#servers').innerHTML = '<p id="servers-empty">The games list could not be loaded.</p>';
-setInterval(render, 30000); render();
+  // ── hero video: soften the loop point with a breath of the poster ──
+  (() => { const v = document.getElementById('heroVideo'); v.addEventListener('timeupdate', () => { if (v.duration && v.currentTime > v.duration - 1.0) v.style.opacity = '0.25'; else if (v.currentTime < 1.2) v.style.opacity = '1'; }); })();
+
+  // ── the interactive world ──
+  const REALMS = [
+    { id: 'villages', tab: 'Living villages', img: 'media/workday.jpg', h: 'Villages that live their own lives', p: 'Every settlement in Aetheria is a small society. Villagers are born, grow up day by day, take a trade, fall into moods, remember how you treated them — and talk to you, start conversations, ask favours and trade at their shops.', ul: ['Children grow: child, teen, adult, elder — and look like their parents', 'Shops, a pet shop, barter, a daily economy that really ticks', 'Leaders, a night watch, fines and wanted levels — the law is alive too', 'Raiders come at night. The village defends itself. It can never be destroyed'] },
+    { id: 'creatures', tab: 'Creatures & taming', img: 'media/fox.png', h: 'Sixty kinds of creature, every one an individual', p: 'No two animals in Aetheria are the same creature twice. Size, coat, horns, temperament and gifts are inherited and mixed; babies grow; companions learn and level. Discover a kind and its page opens in your Taming Guide — what it eats, how to win it, what it can do, how its young inherit.', ul: ['Tame with the right gifts; ride the great ones; set them to gather', 'Bloodlines: parents pass their looks and bent to their young', 'Mutations — albino, midnight, golden, luminous', 'Every voice is its own: pitched by the animal\u2019s true size and age'] },
+    { id: 'bosses2', tab: 'World bosses', img: 'media/forgeheart.jpg', h: 'Ten giants, each waiting in its own lair', p: 'Scattered across the lands stand rings of stone and crystal: the lairs of the world bosses. Each is bound to its home and fights in three deepening phases, with a weakness to learn and relics to win. Drag one too far and it breaks off, returns, and heals — they are not stupid, and they are not fair.', ul: ['Always full detail, boss bar and battle music while engaged', 'Roars with real echo for the true giants — heard 170 metres off', 'Felled bosses return after their days; your fame remembers every one'] },
+    { id: 'building', tab: 'Building & plans', img: 'media/shot-newworld.jpg', h: 'Build free — or place a home from a plan', p: 'Shape the world block by block if you like. Or open the plan book: cottages, a longhouse, a farmstead, a market stall, a watchtower — gather the pieces, set the plan down, and the ground itself rises and settles to meet it, with no floating edges.', ul: ['Free building stays exactly as free as ever', 'Plans are ordinary pieces — extend them however you wish', 'Ground forming levels the plot and blends a gentle apron around it'] },
+    { id: 'tides', tab: 'The Tides', img: 'media/underwater.jpg', h: 'Fishing villages, harbours and the world below', p: 'On the coasts, villages turn their faces to the sea: docks, a lighthouse, the day\u2019s catch coming in. Below the surface lies a second world — reefs, turtles, manta rays, glow jellies, and things with teeth.', ul: ['Coastal settlements with docks and fisher families', 'Nine sea species woven into the living world', 'The Tides add-on pack: coral shallows, tide coasts, pearls and more'] },
+    { id: 'together2', tab: 'Playing together', img: 'media/village.jpg', h: 'Your world, your friends, no server to rent', p: 'Host a game and you ARE the server. Friends join from anywhere with a six-letter code; public games are listed here and in the game. If your world uses add-ons a friend lacks, joining installs them automatically.', ul: ['Player names and levels over every head; player cards with your deeds', 'Trade face to face, send gifts, talk in text and voice', 'Hosts choose PvP or PvE, who can build, who can open chests — and can quiet or send out troublemakers', 'Chat is moderated: the worst words are starred before anyone sees them'] },
+  ];
+  const tabs = document.getElementById('tabs'), realm = document.getElementById('realm');
+  const showRealm = (r) => { realm.innerHTML = `<img src="${r.img}" alt=""><div class="txt"><h3>${r.h}</h3><p>${r.p}</p><ul>${r.ul.map((li) => `<li>${li}</li>`).join('')}</ul></div>`; for (const b of tabs.children) b.classList.toggle('on', b.dataset.id === r.id); };
+  for (const r of REALMS) { const b = document.createElement('button'); b.className = 'tab'; b.dataset.id = r.id; b.textContent = r.tab; b.onclick = () => showRealm(r); tabs.append(b); }
+  showRealm(REALMS[0]);
+
+  // ── world bosses ──
+  const BOSSES = [
+    ['The Spore Crown', 'Mother of the Hollow Dark', 'Mushroom Hollow', 'Every mushroom in the hollow is one body. She is the part that learned to walk.'],
+    ['Cindermaw', 'Alpha of the Ember Wastes', 'Ember Wastes', 'The wastes have many hounds. They all walk behind one shadow.'],
+    ['The Pale Sentinel', 'Knight of the Drowned Gate', 'Shadow Lands', 'It still stands where the gate fell. It has never been told the war is over.'],
+    ['The Gemweaver Matriarch', 'Queen Under the Mountain', 'Crystal Caverns', 'Miners hear her weaving three valleys away. The wise ones turn back.'],
+    ['The Briarheart Ancient', 'The Rose That Walks', 'Deep Jungle', 'Cut one rose in its grove a hundred years ago, and it stood up.'],
+    ['The Rimeheart Colossus', 'Winter Standing Up', 'Frozen North', 'Travellers mistake it for a mountain. Once. The mountain opens its eyes.'],
+    ['The Veilmoth Queen', 'She Who Eats the Moonlight', 'Dream Boughs', 'She circles high, and the dust of her wings falls in slow veils.'],
+    ['The Forgeheart', 'The Volcano That Breathes', 'The First Forge', 'The first smiths did not build their forge here. They found it breathing, and built around it.'],
+    ['The Aether Sentinel', 'Keeper of the High Rings', 'Celestial Highlands', 'It was built to guard the sky road. The road is gone. It guards the memory of it.'],
+    ['The Storm Wyrm', 'The River in the Sky', 'Waterfall Isles', 'Islanders leave fish on the falls for it. Not worship. Rent.'],
+  ];
+  document.getElementById('bossGrid').innerHTML = BOSSES.map(([n, t, l, lore]) => `<div class="boss"><div class="land">${l}</div><h3>${n}</h3><div class="title">${t}</div><p class="lore">${lore}</p></div>`).join('');
+
+  // ── gallery lightbox ──
+  const lb = document.getElementById('lightbox'); document.querySelectorAll('.gallery figure').forEach((f) => (f.onclick = () => { lb.querySelector('img').src = f.querySelector('img').src; lb.style.display = 'flex'; })); lb.onclick = () => (lb.style.display = 'none');
+
+  // ── updates + downloads (from the same feed the game reads) ──
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  fetch('updates.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
+    document.getElementById('updList').innerHTML = (d.updates || []).map((u) => `<div class="upd"><h3>Version ${esc(u.v)}</h3><time>${esc(u.date)}</time><ul>${(u.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul></div>`).join('');
+    const base = `https://github.com/iviyst/AETHERIA/releases/download/v${d.latest}`;
+    document.getElementById('dlBtns').innerHTML = `<a class="btn" href="${base}/Aetheria-Setup-${d.latest}.exe">Windows — Installer</a><a class="btn" href="${base}/Aetheria.exe">Windows — Portable</a><a class="btn" href="${base}/Aetheria.apk">Android — APK</a>`;
+  }).catch(() => { document.getElementById('updList').innerHTML = '<p class="meta">Could not load the updates feed.</p>'; });
+
+  // ── live games + the world wire (same free brokers the game uses) ──
+  const games = new Map(), deeds = [];
+  const rel = (t) => { const s = Math.max(0, (Date.now() - t) / 1000); return s < 8 ? 'just now' : s < 60 ? `${s | 0}s ago` : s < 3600 ? `${(s / 60) | 0}m ago` : `${(s / 3600) | 0}h ago`; };
+  function drawGames() {
+    const elx = document.getElementById('games'); const list = [...games.values()].filter((g) => Date.now() - g.seen < 70000).sort((a, b) => b.seen - a.seen);
+    document.getElementById('statGames').textContent = list.length; document.getElementById('statPlayers').textContent = list.reduce((a, g) => a + (g.players || 0), 0);
+    elx.innerHTML = list.length ? '' : '<p class="meta">No public games this minute. Start one: open the game, Play together → Online, host with “List it publicly” on.</p>';
+    for (const g of list) { const d = document.createElement('div'); d.className = 'game';
+      d.innerHTML = `<a class="btn join" style="padding:7px 16px; font-size:15px" href="play/#/join/${esc(g.code)}">Join</a><b>${esc(g.name)}</b><span class="pill">${g.pub ? 'public' : 'unlisted'}</span><div class="meta">Hosted by ${esc(g.host)} · ${g.players}/${g.max} players${g.ping ? ` · answers in ${g.ping} ms` : ''}${g.locked ? ' · password' : ''}</div>${g.rules ? `<div class="meta">${esc(g.rules)}</div>` : ''}${g.mods && g.mods.length ? `<div class="meta">Add-ons: ${g.mods.map((m) => `${esc(m.name)} ${esc(m.v)}`).join(', ')} — any you lack are installed for you when you join</div>` : ''}`;
+      elx.append(d); } }
+  function drawDeeds() {
+    document.getElementById('statDeeds').textContent = deeds.length;
+    const elx = document.getElementById('deeds'); if (!deeds.length) return;
+    elx.innerHTML = deeds.slice(0, 12).map((d) => { const say = { discovered: `discovered the <b>${esc(d.text)}</b>`, tamed: `tamed <b>${esc(d.text)}</b>`, boss: `felled the world boss <b>${esc(d.text)}</b>`, errand: `finished ${esc(d.text)}` }[d.kind] || esc(d.text);
+      return `<div class="deed"><span class="when">${rel(d.t)}</span><span class="who">${esc(d.who)}</span> ${say}${d.game ? ` <span class="meta">in “${esc(d.game)}”</span>` : ''}</div>`; }).join(''); }
+  setInterval(() => { drawGames(); drawDeeds(); }, 5000);
+  const BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
+  let bi = 0, client = null, probeN = 0; const probes = new Map();
+  function connect() { if (client) try { client.end(true); } catch (e) {}
+    client = mqtt.connect(BROKERS[bi], { reconnectPeriod: 4000, connectTimeout: 12000 });
+    let live = false; const swap = setTimeout(() => { if (!live) { bi = (bi + 1) % BROKERS.length; connect(); } }, 15000);
+    client.on('connect', () => { live = true; clearTimeout(swap); client.subscribe(['aetheria/v1/lobbies/+', 'aetheria/v1/pong/+', 'aetheria/v1/wire']); });
+    client.on('error', () => {});
+    client.on('message', (topic, payload) => { try { const j = JSON.parse(payload.toString());
+      if (topic.startsWith('aetheria/v1/lobbies/')) { const code = topic.split('/').pop(); const old = games.get(code); games.set(code, { ...j, code, seen: Date.now(), ping: old?.ping }); if (!old?.ping) probe(code); drawGames(); }
+      else if (topic.startsWith('aetheria/v1/pong/')) { const n = topic.split('/').pop(), p = probes.get(n); if (p) { probes.delete(n); const g = games.get(p.code); if (g) { g.ping = Math.round(performance.now() - p.t); drawGames(); } } }
+      else if (topic === 'aetheria/v1/wire') { if (j && j.who && j.kind) { deeds.unshift(j); if (deeds.length > 40) deeds.pop(); drawDeeds(); } }
+    } catch (e) {} }); }
+  function probe(code) { if (!client?.connected) return; const n = 'w' + (++probeN) + Math.random().toString(36).slice(2, 7); probes.set(n, { code, t: performance.now() }); client.publish('aetheria/v1/probe/' + code, JSON.stringify({ n })); setTimeout(() => probes.delete(n), 6000); }
+  connect();
 </script>
-</body></html>
+</body>
+</html>
