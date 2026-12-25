@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d1a"><title>Aetheria — the infinite enchanted world</title>
+<meta name="description" content="Aetheria is a fantasy survival world of living villages, tameable creatures and world bosses. Play in your browser, on Windows or on Android — and play together from anywhere.">
+<style>
+  :root { --bg:#0b0d1a; --panel:#141830; --panel2:#1a1e3d; --gold:#c9a227; --gold2:#f0d060; --ink:#e8e4d8; --dim:#9a94a8; --cyan:#7ae0ff; }
+  * { box-sizing:border-box } body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, sans-serif }
+  a { color:var(--gold2) } .wrap { max-width:1020px; margin:0 auto; padding:0 20px }
+  header { text-align:center; padding:64px 20px 30px; background:radial-gradient(700px 320px at 50% -60px, #2a2f5e 0%, var(--bg) 70%) }
+  h1 { font:700 56px Georgia, serif; letter-spacing:.14em; margin:0; color:var(--gold2); text-shadow:0 2px 24px rgba(240,208,96,.35) }
+  header p { color:var(--dim); max-width:640px; margin:14px auto 26px }
+  .btn { display:inline-block; padding:13px 30px; border-radius:10px; border:1px solid var(--gold); background:linear-gradient(180deg,#2a2f5e,#1a1e3d); color:var(--gold2); font-weight:700; text-decoration:none; margin:4px }
+  .btn.main { background:linear-gradient(180deg,#8a6d1c,#5e4a10); color:#fff2c0 }
+  .btn:hover { filter:brightness(1.15) }
+  section { padding:34px 0 } h2 { font:700 26px Georgia, serif; color:var(--gold2); letter-spacing:.06em; margin:0 0 6px }
+  .sub { color:var(--dim); margin:0 0 18px }
+  .card { background:var(--panel); border:1px solid #2c3160; border-radius:12px; padding:16px 18px; margin:10px 0 }
+  .card b { color:#fff } .card small { color:var(--dim); display:block }
+  .row { display:flex; justify-content:space-between; gap:14px; align-items:center; flex-wrap:wrap }
+  .tag { font-size:12px; border:1px solid var(--gold); color:var(--gold2); border-radius:20px; padding:1px 9px; white-space:nowrap }
+  .tag.lock { border-color:#7a4a8a; color:#d8a0ff } .tag.ping { border-color:#3f7a4a; color:#9fe070 }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:12px }
+  .grid .card { margin:0 } ul { margin:8px 0 0; padding-left:20px } li { margin:3px 0 }
+  footer { color:var(--dim); text-align:center; padding:34px 20px 44px; font-size:14px }
+  #servers-empty { color:var(--dim) }
+</style></head>
+<body>
+<header>
+  <h1>AETHERIA</h1>
+  <p>The infinite enchanted world. Gather, build, tame what will have you, talk with the villagers who live there — and watch the horizon for what sleeps in the old lands.</p>
+  <a class="btn main" href="play/">▶ Play in your browser</a>
+  <a class="btn" href="#download">Download</a>
+  <a class="btn" href="#servers">Live games</a>
+  <p id="verline" style="margin-top:18px"></p>
+</header>
+<div class="wrap">
+  <section id="servers">
+    <h2>Live games</h2>
+    <p class="sub">Public online games happening right now. Join one from the game itself — Play together → Online — or tap Join and this page hands you straight in. Private games are never listed; their hosts share a six-letter code instead.</p>
+    <div id="servers"><p id="servers-empty">Looking for games…</p></div>
+  </section>
+  <section id="updates">
+    <h2>Latest updates</h2>
+    <p class="sub">Every release, newest first. The web version is always the latest; the Windows and Android versions tell you in-game when a new one is out.</p>
+    <div id="updates-list"><p class="sub">Loading…</p></div>
+  </section>
+  <section id="download">
+    <h2>Download</h2>
+    <p class="sub">Free. The Windows installer and portable build, and the Android APK, live in the game's download folder. The APK installs over the one you have and keeps your worlds.</p>
+    <div class="card row"><div><b>Windows &amp; Android downloads</b><small>Setup installer, portable Windows build and Android APK, always the latest version.</small></div><a class="btn" id="drive-link" href="https://drive.google.com/drive/folders/1St4UgifvCIhBl3iK_Ady3ZmHitLyHCTX?usp=sharing">Open the download folder</a></div>
+    <div class="grid">
+      <div class="card"><b>Play on this website</b><small>Nothing to install — the full game, in your browser. On a computer or tablet you will be offered <i>Install Aetheria</i>: that puts it on your home screen or desktop like a real app, and it keeps itself up to date. On iPhone or iPad, use Share → Add to Home Screen.</small></div>
+      <div class="card"><b>Play together, from anywhere</b><small>One player hosts; everyone else joins with a six-letter code. No server to pay for, no router settings — the games connect directly. If the host's world uses add-ons you don't have, joining installs them for you.</small></div>
+      <div class="card"><b>Your worlds are yours</b><small>Saves live on your device and carry over between versions. Nothing about your worlds is uploaded anywhere.</small></div>
+    </div>
+  </section>
+</div>
+<footer>Aetheria — built by Chris, with Muse. <span id="footver"></span></footer>
+<script src="https://unpkg.com/mqtt@5/dist/mqtt.min.js"></script>
+<script>
+const $ = (s) => document.querySelector(s);
+fetch('updates.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
+  $('#verline').innerHTML = 'Now playing: <b style="color:var(--gold2)">version ' + d.latest + '</b>';
+  $('#footver').textContent = 'Version ' + d.latest + '.';
+  $('#drive-link').href = d.drive;
+  $('#updates-list').innerHTML = d.updates.map((u) => '<div class="card"><div class="row"><b>' + u.title + '</b><span class="tag">v' + u.version + ' · ' + u.date + '</span></div><ul>' + u.notes.map((n) => '<li>' + n + '</li>').join('') + '</ul></div>').join('');
+}).catch(() => { $('#updates-list').innerHTML = '<p class="sub">The update list could not be loaded.</p>'; });
+
+// ── the live games list: the same public directory the game itself uses ──
+const BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
+const ROOT = 'aetheria/v1', entries = new Map(), probed = new Set();
+function render() {
+  const list = [...entries.values()].filter((e) => Date.now() - e.seen < 70000).sort((a, b) => b.seen - a.seen);
+  $('#servers').innerHTML = list.length ? list.map(({ code, info, ping }) =>
+    '<div class="card row"><div><b>' + esc(info.name) + '</b>' +
+    '<small>Hosted by ' + esc(info.host) + ' · ' + info.players + ' of ' + info.max + ' players · day ' + info.day + (info.voice ? ' · voice chat' : '') + '</small>' +
+    '<small>' + esc(info.rules) + '</small>' +
+    (info.mods && info.mods.length ? '<small>Add-ons: ' + esc(info.mods.map((m) => m.name + ' ' + m.v).join(', ')) + ' — installed for you when you join</small>' : '') +
+    '</div><div>' +
+    (ping !== undefined ? '<span class="tag ping">answers in ' + ping + ' ms</span> ' : '') +
+    (info.locked ? '<span class="tag lock">password</span> ' : '<span class="tag">public</span> ') +
+    '<a class="btn" href="play/#/join/' + code + '">Join</a></div></div>').join('')
+    : '<p id="servers-empty">No public games are listed right now. Host one from the game — Play together → Online — and it will appear here.</p>';
+}
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function connectBroker(i) {
+  const c = mqtt.connect(BROKERS[i % BROKERS.length], { clientId: 'aetheria-site-' + Math.random().toString(36).slice(2, 10), reconnectPeriod: 5000, connectTimeout: 12000 });
+  let up = false;
+  c.on('connect', () => { up = true; c.subscribe(ROOT + '/lobbies/+'); });
+  c.on('error', () => { if (!up) { try { c.end(true); } catch (e) {} connectBroker(i + 1); } });
+  setTimeout(() => { if (!up) { try { c.end(true); } catch (e) {} connectBroker(i + 1); } }, 14000);
+  c.on('message', (topic, payload) => {
+    if (topic.startsWith(ROOT + '/lobbies/')) { const code = topic.slice(ROOT.length + 9), text = payload.toString();
+      if (!text) entries.delete(code); else { try { const info = JSON.parse(text); entries.set(code, { code, info, seen: Date.now(), ping: entries.get(code)?.ping }); } catch (e) {} }
+      render();
+      if (!probed.has(code)) { probed.add(code); const n = Math.random().toString(36).slice(2, 10), t0 = Date.now();
+        c.subscribe(ROOT + '/pong/' + n); c.publish(ROOT + '/probe/' + code, JSON.stringify({ n }));
+        const h = (t2) => { if (t2 === ROOT + '/pong/' + n) { const e = entries.get(code); if (e) { e.ping = Date.now() - t0; render(); } c.removeListener('message', h); } };
+        c.on('message', h); setTimeout(() => c.removeListener('message', h), 8000); }
+      return; }
+  });
+}
+if (window.mqtt) connectBroker(0); else $('#servers').innerHTML = '<p id="servers-empty">The games list could not be loaded.</p>';
+setInterval(render, 30000); render();
+</script>
+</body></html>
