@@ -1,12 +1,23 @@
 {
   "drive": "https://drive.google.com/drive/folders/1St4UgifvCIhBl3iK_Ady3ZmHitLyHCTX?usp=sharing",
-  "latest": "2.9.1",
+  "latest": "2.9.2",
   "updates": [
+    {
+      "version": "2.9.2",
+      "date": "2026-12-25",
+      "title": "Downed, not dead \u2014 revives, evolution, and everything tameable",
+      "notes": [
+        "Companions no longer die when they are beaten: they go DOWN, and you revive them by holding Use beside them (half health). A life holds only ten falls \u2014 the next fall after the tenth revival is forever",
+        "At level 10 a companion EVOLVES, once: visibly larger, a third more health, a stronger bite, longer crystals \u2014 and the change heals it",
+        "Everything can be tamed now, except world bosses, altar bosses and people. Kinds with no favourite food take gifts by diet: forage for plant-eaters, meat for hunters, opals and glowcaps for the ones that do not eat",
+        "The Taming Guide tells all of it: revives, the ten falls, and evolution"
+      ]
+    },
     {
       "v": "2.9.1",
       "date": "2026-12-25",
       "notes": [
-        "Crafting fixed: every station works its own queue at the same time — the furnace smelts while the loom weaves",
+        "Crafting fixed: every station works its own queue at the same time \u2014 the furnace smelts while the loom weaves",
         "What a station makes now waits inside that station for you to collect, instead of jumping into your pack. Hand crafting still goes to your pack",
         "If a station is removed with work queued, everything you put in is given back"
       ]
@@ -16,8 +27,8 @@
       "date": "2026-12-25",
       "notes": [
         "Players are people now: your name and level ride over your head, and your player card shows your code and your deeds",
-        "Trade face to face — both offers on the table, both must accept, the host settles it — and send gifts from your pack",
-        "Chat moderation: the strongest words are starred, hosts can quiet a guest’s chat, and muting a player silences them for you",
+        "Trade face to face \u2014 both offers on the table, both must accept, the host settles it \u2014 and send gifts from your pack",
+        "Chat moderation: the strongest words are starred, hosts can quiet a guest\u2019s chat, and muting a player silences them for you",
         "The World Wire: discoveries, tames, felled bosses and finished errands in online games appear live on the website",
         "The website itself: a magical new front page with a living hero film, an interactive tour of the world, the ten world bosses, and a gallery"
       ]
@@ -25,14 +36,14 @@
     {
       "date": "2026-12-25",
       "notes": [
-        "Online play: host a game and friends join from anywhere with a six-letter code — no server, no router settings. Public games are listed here on the website and in the game, with player counts and add-ons shown.",
+        "Online play: host a game and friends join from anywhere with a six-letter code \u2014 no server, no router settings. Public games are listed here on the website and in the game, with player counts and add-ons shown.",
         "Add-ons travel with the game: if a world uses add-ons you don't have, joining downloads and installs them for you, then brings you back in.",
-        "World bosses: ten huge territorial bosses now lair in their own lands — stone-ring lairs, three phases each, relic drops, and roars that echo off the hills.",
-        "Living villages: settlements with families, shops, pets, conversations, errands, raids and law — plus the Taming Guide in your journal for every creature you discover.",
-        "Creatures look and sound better: two-layer fur, rounder bodies up close, softer light — and every animal's voice is now pitched by its own size and age.",
+        "World bosses: ten huge territorial bosses now lair in their own lands \u2014 stone-ring lairs, three phases each, relic drops, and roars that echo off the hills.",
+        "Living villages: settlements with families, shops, pets, conversations, errands, raids and law \u2014 plus the Taming Guide in your journal for every creature you discover.",
+        "Creatures look and sound better: two-layer fur, rounder bodies up close, softer light \u2014 and every animal's voice is now pitched by its own size and age.",
         "Play in the browser from this website, and install it as an app when offered."
       ],
-      "title": "Play from anywhere — online games, world bosses and the taming guide",
+      "title": "Play from anywhere \u2014 online games, world bosses and the taming guide",
       "version": "2.8.0"
     }
   ]
