@@ -1,12 +1,12 @@
-// Aetheria web app service worker — v3.0.0
+// Aetheria web app service worker — v3.1.0
 // The build fills in the version and the file list (see tools/build.mjs).
 //
 // The page itself is network first, so a new version is picked up on the next
 // visit. The game files have a hash in their names, so once saved they never
 // change and are served straight from the cache. Everything needed to play is
 // saved on the first visit, so the game also starts with no internet.
-const CACHE = 'aetheria-3.0.0';
-const FILES = ['./', 'manifest.webmanifest', "assets/chunk-7FN7HUN4.js", "assets/game-FNUZDDTB.js", "assets/main-7RK42UYL.js", "assets/style.css"];
+const CACHE = 'aetheria-3.1.0';
+const FILES = ['./', 'manifest.webmanifest', "assets/chunk-XYZH6ISJ.js", "assets/game-OWXBQQTN.js", "assets/main-FDSJ5EP6.js", "assets/style.css"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();

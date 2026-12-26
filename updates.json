@@ -3,6 +3,38 @@
   "latest": "3.0.0",
   "updates": [
     {
+      "version": "3.1.0",
+      "date": "2026-12-26",
+      "title": "New Bloodlines — new species, tiers, skills, jobs and evolution",
+      "notes": [
+        "TWO DIFFERENT KINDS MAKE A NEW KIND: pair two different creatures and the young one is a species of its own, with its own body, colours, name and page in your journal. It never just copies one of its parents. The same two kinds can give a different new species at every tier",
+        "TWO OF THE SAME KIND give young in new colours and patterns, with traits from both parents and new ones besides. There are 33 traits. Now and then such a pair has something nobody expected: a stronger species of its own",
+        "SIX TIERS: Common, Uncommon, Rare, Epic, Legendary and Mythical, for every creature in the world. Any pairing can turn out better than its parents, and the Pair with… screen shows the chances",
+        "FOUR COMPANIONS AT ONCE: bring out up to four. They have their own bars on the play screen and walk beside and behind you",
+        "SKILLS: every companion learns three out of 29, such as Fireball, Mending Light and Meteor, and a fourth when it evolves. They use them by themselves in a fight. Press ` for everybody's best skill, Alt + 1 to 4 for one companion, or click or tap the skill",
+        "JOBS: build a Companion camp (Build, then Stable) and send up to six there. They cut wood, mine, forage, farm, carry, smelt, give goods and stand guard, and fill the chests nearby. They go on, more slowly, while you are away. Workers do not count towards the four",
+        "THEY BUILD FOR YOU: choose a blueprint, press Let companions build it, and workers put it up piece by piece from what is in the chests",
+        "EVOLUTION CHAMBER: build one and evolve a companion at levels 10, 20 and 30. You choose the element: it changes the look, adds a skill and raises the tier",
+        "LEVELS TOGETHER: a Training post trains companions, and you along with them. Companions learn from what you do, and those with the Mentor trait help you both learn faster. They can now reach level 30",
+        "A blueprint can no longer be set down before you have looked at a place for it. Level and discovery messages no longer cover each other. The website's install button stays out of the way while you play",
+        "Your companions from before keep their names, levels and looks, and now have a tier, skills and jobs too"
+      ]
+    },
+    {
+      "version": "3.0.1",
+      "date": "2026-12-26",
+      "title": "Fixes — towns on dry ground, boats in the water, smoother villagers and old houses built anew",
+      "notes": [
+        "TOWNS STAND ON LEVEL, DRY GROUND: in worlds from before 3.0, towns could be left half under water or hanging over a slope. Every town now gets level ground, in old worlds too. Where you have built inside one, your building and the ground under it stay, and the town goes round it",
+        "HARBOURS PUT RIGHT: ships and boats float in the water, piers and jetties stand on posts that reach the sea floor, and steps lead down from a high quay. The ring street runs along the quay instead of out over the harbour",
+        "VILLAGERS MOVE SMOOTHLY: they were moved only eight times a second and now move with every frame, walk at a natural pace, keep to their side of the street and step round you. A short freeze every five seconds near a town is gone",
+        "OLD BLUEPRINT BUILDINGS ARE BUILT AGAIN: cottages, longhouses, farmsteads, stalls and watchtowers placed before 3.0 become the new versions when you open the world, free of charge. What was in the chest stays in the chest. A building is left as it was if something you built is in the way",
+        "A copy of a world with buildings in it is made before anything is changed. It is in your world list, marked “before 3.0.1”",
+        "Fishing Docks and Covered Bridges you place, or have placed, now reach the bottom of the water",
+        "The fish in the sky above coastal towns are now streamers on a pole, and the glowing lanterns and kites are tied to the ground"
+      ]
+    },
+    {
       "version": "3.0.0",
       "date": "2026-12-26",
       "title": "The Living World — new towns, new creatures, levels, rifts, seasons and forty blueprints",
