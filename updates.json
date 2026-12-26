@@ -1,49 +1,78 @@
 {
   "drive": "https://drive.google.com/drive/folders/1St4UgifvCIhBl3iK_Ady3ZmHitLyHCTX?usp=sharing",
-  "latest": "2.9.2",
+  "latest": "2.10.1",
   "updates": [
     {
-      "version": "2.9.2",
-      "date": "2026-12-25",
-      "title": "Downed, not dead \u2014 revives, evolution, and everything tameable",
+      "version": "2.10.1",
+      "date": "2026-12-26",
+      "title": "Fixes — old worlds safe again, a hull for the rowboat, and the two-companion rule holding everywhere",
       "notes": [
-        "Companions no longer die when they are beaten: they go DOWN, and you revive them by holding Use beside them (half health). A life holds only ten falls \u2014 the next fall after the tenth revival is forever",
-        "At level 10 a companion EVOLVES, once: visibly larger, a third more health, a stronger bite, longer crystals \u2014 and the change heals it",
+        "OLD WORLDS ARE SAFE: 2.10.0 put the new creatures in the middle of the species list, and saves name animals by list position — in an old world, some saved companions and journal entries pointed at the wrong animals. The list is restored with the new kinds at the end, so every old animal is itself again — even in a world opened in 2.10.0, because the numbers in the save never changed. Companion records now store the species name too, so this cannot happen again",
+        "The rowboat has a hull now — its planks were placed wrong in 2.10.0",
+        "Village pets no longer wander into your companion list or your save",
+        "The two-companion rule holds everywhere: pet-shop adoptions count, old saves with more out wake with the extras in the stable, and youngsters in the stable grow and heal a little while the world sleeps",
+        "Pairing companions now asks that both are fed and together, and takes a little longer. A wandering hunter bags what it kills",
+        "Correction to the 2.10.0 notes: the breeds number more than twelve thousand, not tens of thousands"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "notes": [
+        "100 NEW CREATURES — 160 kinds in all: land, air, sea, and amphibious kinds that live in both. Every one has its own voice, food, temper and Taming Guide page. The deep sea now holds things worth fearing: the Gravemaw, the Widow Squid, the Kraken Whelp and the Deepmaw Leviathan",
+        "Creatures live by their bellies: grazers graze, and hungry predators hunt smaller creatures — on land and in the sea alike",
+        "THE STABLE: only two companions can be out with you at once; the rest rest in your stable (Companions page) until you call them out. Taming or birthing a third sends it to the stable on its own",
+        "WANDER: tell a companion to roam on its own — grazers forage, hunters hunt, and finds go in its bags. But out there it can be hunted, and one downed while wandering can be finished off. Summon brings it home",
+        "NEW BREEDS: pair two companions of DIFFERENT kinds (Pair with… on a companion's page) and their young is a brand-new breed of both bloods, built on the stronger parent's frame. Tens of thousands of breeds to discover",
+        "VILLAGES ARE EASY TO FIND: far more of them, hearth smoke you can see from hundreds of metres away, gold marks on the map, and the map names the nearest village with its distance and direction",
+        "NEW WORLDS GET CONTINENTS AND TRUE OCEANS: landmasses split by wide, deep seas — down to forty metres and more. Worlds you already have keep their shape exactly as they were",
+        "THE ROWBOAT: craft one at a workbench (8 planks, 2 rope), Use it in the water to launch, climb in from the water, steer with your movement, sprint to row harder. Use it by the shore to haul it back out",
+        "Also aboard from 2.9.2/2.9.3: revive downed companions by holding Use (ten falls per life), evolution at level 10, everything tameable but bosses and people — and bows shoot ONE arrow, knives throw ONE knife, the bow is a proper size, and arrows and knives fly faster and flatter"
+      ],
+      "title": "The Wide World — 100 new creatures, the stable, new breeds, continents and the rowboat",
+      "version": "2.10.0"
+    },
+    {
+      "date": "2026-12-25",
+      "notes": [
+        "Companions no longer die when they are beaten: they go DOWN, and you revive them by holding Use beside them (half health). A life holds only ten falls — the next fall after the tenth revival is forever",
+        "At level 10 a companion EVOLVES, once: visibly larger, a third more health, a stronger bite, longer crystals — and the change heals it",
         "Everything can be tamed now, except world bosses, altar bosses and people. Kinds with no favourite food take gifts by diet: forage for plant-eaters, meat for hunters, opals and glowcaps for the ones that do not eat",
         "The Taming Guide tells all of it: revives, the ten falls, and evolution"
-      ]
+      ],
+      "title": "Downed, not dead — revives, evolution, and everything tameable",
+      "version": "2.9.2"
     },
     {
-      "v": "2.9.1",
       "date": "2026-12-25",
       "notes": [
-        "Crafting fixed: every station works its own queue at the same time \u2014 the furnace smelts while the loom weaves",
+        "Crafting fixed: every station works its own queue at the same time — the furnace smelts while the loom weaves",
         "What a station makes now waits inside that station for you to collect, instead of jumping into your pack. Hand crafting still goes to your pack",
         "If a station is removed with work queued, everything you put in is given back"
-      ]
+      ],
+      "v": "2.9.1"
     },
     {
-      "v": "2.9.0",
       "date": "2026-12-25",
       "notes": [
         "Players are people now: your name and level ride over your head, and your player card shows your code and your deeds",
-        "Trade face to face \u2014 both offers on the table, both must accept, the host settles it \u2014 and send gifts from your pack",
-        "Chat moderation: the strongest words are starred, hosts can quiet a guest\u2019s chat, and muting a player silences them for you",
+        "Trade face to face — both offers on the table, both must accept, the host settles it — and send gifts from your pack",
+        "Chat moderation: the strongest words are starred, hosts can quiet a guest's chat, and muting a player silences them for you",
         "The World Wire: discoveries, tames, felled bosses and finished errands in online games appear live on the website",
         "The website itself: a magical new front page with a living hero film, an interactive tour of the world, the ten world bosses, and a gallery"
-      ]
+      ],
+      "v": "2.9.0"
     },
     {
       "date": "2026-12-25",
       "notes": [
-        "Online play: host a game and friends join from anywhere with a six-letter code \u2014 no server, no router settings. Public games are listed here on the website and in the game, with player counts and add-ons shown.",
+        "Online play: host a game and friends join from anywhere with a six-letter code — no server, no router settings. Public games are listed here on the website and in the game, with player counts and add-ons shown.",
         "Add-ons travel with the game: if a world uses add-ons you don't have, joining downloads and installs them for you, then brings you back in.",
-        "World bosses: ten huge territorial bosses now lair in their own lands \u2014 stone-ring lairs, three phases each, relic drops, and roars that echo off the hills.",
-        "Living villages: settlements with families, shops, pets, conversations, errands, raids and law \u2014 plus the Taming Guide in your journal for every creature you discover.",
-        "Creatures look and sound better: two-layer fur, rounder bodies up close, softer light \u2014 and every animal's voice is now pitched by its own size and age.",
+        "World bosses: ten huge territorial bosses now lair in their own lands — stone-ring lairs, three phases each, relic drops, and roars that echo off the hills.",
+        "Living villages: settlements with families, shops, pets, conversations, errands, raids and law — plus the Taming Guide in your journal for every creature you discover.",
+        "Creatures look and sound better: two-layer fur, rounder bodies up close, softer light — and every animal's voice is now pitched by its own size and age.",
         "Play in the browser from this website, and install it as an app when offered."
       ],
-      "title": "Play from anywhere \u2014 online games, world bosses and the taming guide",
+      "title": "Play from anywhere — online games, world bosses and the taming guide",
       "version": "2.8.0"
     }
   ]
