@@ -3,6 +3,37 @@
   "latest": "3.1.0",
   "updates": [
     {
+      "version": "3.2.0",
+      "date": "2026-12-26",
+      "title": "Deep Water: fishing, boats and what hunts beneath",
+      "notes": [
+        "MUCH FASTER LANDSCAPE: the land is made three to four times faster and plants are placed six times faster, and it is the same land to the last block. A world that is already warm opens in about half the time, new land appears almost at once, and the short stops while travelling, cutting trees or picking things up are gone. The game also needs fewer processor cores and does less work in every frame",
+        "GO FISHING: 66 original fish live in nine kinds of water, from village ponds, rivers, lakes and marshes to the shallows, the open ocean, the deep grounds, the Hollow Sea and glowing cave pools. They bite only where there is real water, never on land or through a wall",
+        "A REAL FIGHT ON THE LINE: hold Use and let go to cast, press Use when the float goes under, then reel, lean against the pull and give slack before the line breaks. The rod bends, the line goes tight and both hands stay on it. Works with mouse, keys, controller and touch, and Settings has an easier fight and tap-to-reel",
+        "HONEST LUCK: the odds are on screen before you cast and are exactly what is rolled, once, as the line goes in. Rod, bait, water, hour and weather change them. How well you fight only decides whether you land the fish",
+        "TWELVE RODS IN FIVE TIERS, from the Reed Pole to the Moonwake and Leviathan’s Rest, each with its own numbers, perk, look and way of moving",
+        "A TACKLE DEALER IN EVERY TOWN, on the quay or in the market: buy, sell and trade in rods, compare them, buy bait and sell your catch for marks. Your first pole and worms are a gift. Rods you made before still work: hold one and press Use",
+        "TRADE WITH FRIENDS: offer rods and marks, give a rod as a gift, or put one on the notice board. Both sides must agree to the same offer, any change asks both again, and the host keeps the book so nothing is copied or lost",
+        "BUILD YOUR OWN BOAT at a harbour dealer or a boatyard you build yourself: six hulls, 15 working parts, paint, trim, flags and extras. Launch, steer, carry friends and companions, mend and store her, and keep up to eight. Every boat says which waters she is made for and warns you before she is out of her depth",
+        "BIG FISH THAT HUNT: five great species can go for swimmers, companions and boats once they are heavy enough. You get a warning first, and you can leave the water, sail away, beat a drum, throw a harpoon or fight. Companions are hurt but never lost to them, and towns, bases and Peaceful worlds are safe",
+        "A FISHING SCREEN (the . key, or the Fishing tab) with your tackle and odds, a journal of every fish and your best sizes, your creel, boats, trades and a log",
+        "The host keeps everybody’s rods, fish, marks and boats in the world’s save. Old worlds open as before, and an old rowing boat becomes a boat in your book"
+      ]
+    },
+    {
+      "version": "3.1.1",
+      "date": "2026-12-26",
+      "title": "Peaceful villages, open doors and a sharp Ultra",
+      "notes": [
+        "NO MORE BUILDING OR MINING IN VILLAGES: nobody can dig, place blocks, build, chop trees, till or cast ice walls inside a village, up to its edge and twenty metres down. The same goes for Creative, companions and everyone you play with. You can still use the doors, stalls and stations, and pick flowers and herbs by hand",
+        "If your base was there before the village came, the ground under it is still yours. Anything you built in a village stays and can be taken down, and you can clear away blocks that were put there. Old holes in the villages are filled in, but never close to something you built",
+        "WALK STRAIGHT IN: no table, chair, crate or bed stands behind the door of a blueprint any more. Every one of the 41 blueprints is now walked through by a test: every door, every stair, every bed and chest",
+        "Twelve blueprints were changed: Rose Cottage, Timbered Townhouse, Moonlit Villa, Farmstead, Windmill, Carpenter’s Yard, Alchemist’s Tower, Gatehouse, Corner Tower, Castle, Lighthouse and Stone Circle. In the Castle you can now get into the four towers and walk along the walls",
+        "The buildings you already made from them are changed too, the first time you open your world, with everything still in the chests. What you moved yourself stays where you put it. A copy of the world as it was is kept in your list",
+        "ULTRA LOOKS LIKE ULTRA AGAIN: a few slow seconds while a world loaded could leave the picture blurry and jagged until you started the game again. Loading no longer counts, Ultra never goes below 85% sharpness, and full sharpness always comes back"
+      ]
+    },
+    {
       "version": "3.1.0",
       "date": "2026-12-26",
       "title": "New Bloodlines — new species, tiers, skills, jobs and evolution",

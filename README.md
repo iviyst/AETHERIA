@@ -8,6 +8,10 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 3.2 — Deep Water
+
+Fishing in nine kinds of water with 66 original fish, twelve rods in five tiers, odds that are shown before you cast, a tackle dealer in every town, trading between players, boats you build and sail yourself, and very large fish that hunt. Nobody can dig or build in villages any more, and every blueprint can be walked straight into. The landscape is made three to four times faster.
+
 ## New in 3.1 — New Bloodlines
 
 Pair two different creatures and their young are a species of their own. Six tiers from Common to Mythical, 33 traits, four companions out at once, 29 companion skills, companions that gather, build and fill chests, and an evolution chamber. Towns now stand on dry ground, boats float and villagers move smoothly.
