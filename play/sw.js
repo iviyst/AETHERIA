@@ -1,10 +1,38 @@
-// Aetheria web app service worker — v2.8.0
-// Network first for the game page itself, so a new version is picked up on
-// the next visit; the cache is only a fallback for playing offline.
-const CACHE = 'aetheria-2.10.1';
-self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.add('./'))); });
-self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+// Aetheria web app service worker — v3.0.0
+// The build fills in the version and the file list (see tools/build.mjs).
+//
+// The page itself is network first, so a new version is picked up on the next
+// visit. The game files have a hash in their names, so once saved they never
+// change and are served straight from the cache. Everything needed to play is
+// saved on the first visit, so the game also starts with no internet.
+const CACHE = 'aetheria-3.0.0';
+const FILES = ['./', 'manifest.webmanifest', "assets/chunk-7FN7HUN4.js", "assets/game-FNUZDDTB.js", "assets/main-7RK42UYL.js", "assets/style.css"];
+
+self.addEventListener('install', (e) => {
+  self.skipWaiting();
+  // One missing file must not stop the rest from being saved.
+  e.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) => c.add(f).catch(() => {})))));
+});
+
+self.addEventListener('activate', (e) => {
+  // Only Aetheria's own old caches: other games on this site keep theirs.
+  e.waitUntil(caches.keys()
+    .then((ks) => Promise.all(ks.filter((k) => k.startsWith('aetheria-') && k !== CACHE).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()));
+});
+
+const save = (req, res) => {
+  if (res.ok && res.type === 'basic') { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+  return res;
+};
+
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
-  e.respondWith(fetch(e.request).then((r) => { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); return r; }).catch(() => caches.match(e.request, { ignoreSearch: true })));
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (/\/assets\/.+-[A-Z0-9]{8}\.js$/i.test(url.pathname)) {
+    e.respondWith(caches.match(e.request).then((hit) => hit ?? fetch(e.request).then((r) => save(e.request, r))));
+    return;
+  }
+  e.respondWith(fetch(e.request).then((r) => save(e.request, r))
+    .catch(() => caches.match(e.request, { ignoreSearch: true }).then((hit) => hit ?? Response.error())));
 });

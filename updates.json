@@ -3,6 +3,23 @@
   "latest": "2.10.1",
   "updates": [
     {
+      "version": "3.0.0",
+      "date": "2026-12-26",
+      "title": "The Living World — new towns, new creatures, levels, rifts, seasons and forty blueprints",
+      "notes": [
+        "TOWNS REBUILT: eight peoples, each with their own houses, great building and colours, from mushroom houses under a giant tree to white halls below a floating garden. No two towns are laid out or paved the same. Walk into the houses, travel by waygate, make a wish, fight in the arena, have your fortune told, trade with travellers, and come back on the seventh night for the festival",
+        "VILLAGERS ARE PEOPLE NOW: every one has their own build, face, hair and clothes, and they move: they walk to work, hammer, bake, fish, play the lute, chat in groups, sit down to eat and go to bed",
+        "ALL 160 CREATURES REMADE: real shapes with fur, scales, feathers and stone, and proper running, striking, sleeping and falling",
+        "LEVELS AND SKILLS: 50 levels, 20 skills in four branches, daily bounties and achievements. Old worlds get credit for what you already did",
+        "SKY RIFTS: step into a tear in the air for three waves and a champion with powers of its own. Combos, critical hits, finishing blows and perfect dodges",
+        "SEASONS AND SKIES: spring, summer, autumn and winter, auroras, and nights when stars fall and can be found. A round map and a compass show the way",
+        "STABLES: build one and your resting companions stand in the stalls. The Companions screen now shows every pet you own, with a picture",
+        "BLUEPRINTS: 43 plans with pictures, from cottages and a townhouse to a castle, lighthouse, windmill and hedge maze, in the wood, stone and roof you choose. More than 80 new pieces to build with",
+        "Fixed: ladders can be climbed wherever they stand, sideways stairs and roofs no longer collide the wrong way round, village raids no longer end the moment they begin, and you can now help fight the raiders",
+        "OLD WORLDS ARE SAFE: they open as before. Where you built inside a village, the new town leaves your building and the ground alone"
+      ]
+    },
+    {
       "version": "2.10.1",
       "date": "2026-12-26",
       "title": "Fixes — old worlds safe again, a hull for the rowboat, and the two-companion rule holding everywhere",
