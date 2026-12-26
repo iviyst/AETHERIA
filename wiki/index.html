@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetheria wiki: guides, creatures, items and world boss locations</title>
+<meta name="description" content="The Aetheria wiki. Find every world boss in your own world from its seed, with coordinates. Guides, creatures, recipes, ores, fish, boats, spells and skills.">
+<meta name="theme-color" content="#07060f">
+<link rel="stylesheet" href="wiki.css">
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Contents" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="#/"><b>AETHERIA</b><small>Wiki</small></a>
+  <div class="search" role="search">
+    <input id="q" type="search" placeholder="Search creatures, items, guides…" autocomplete="off" spellcheck="false" aria-label="Search the wiki" aria-controls="hits">
+    <div id="hits" class="hits" role="listbox" hidden></div>
+  </div>
+  <nav class="out"><a href="../">Home</a><a class="play" href="../play/">Play</a></nav>
+</header>
+<div class="frame">
+  <nav class="side" id="side" aria-label="Wiki contents"></nav>
+  <main id="page" tabindex="-1"><p class="dim">Opening the book…</p></main>
+</div>
+<noscript><p style="padding:90px 20px">The wiki needs JavaScript to look things up.</p></noscript>
+<script type="module" src="wiki.js"></script>
+</body>
+</html>

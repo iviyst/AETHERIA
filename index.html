@@ -35,6 +35,7 @@
   .rule { height: 1px; background: linear-gradient(90deg, transparent, var(--line), transparent); margin: 0 0 22px; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; backdrop-filter: blur(6px); }
+  .guides a { color: var(--text); text-decoration: none; } .guides a:hover, a.boss:hover { border-color: var(--gold); } a.boss { display: block; color: inherit; text-decoration: none; }
   .card h3 { margin: 0 0 10px; color: var(--gold); font-size: 20px; }
   .game { border-top: 1px solid rgba(240,208,96,0.18); padding: 12px 0; } .game:first-of-type { border-top: 0; }
   .game b { font-size: 18px; } .meta { color: var(--dim); font-size: 14.5px; }
@@ -77,6 +78,7 @@
   <div class="cta">
     <a class="btn" href="play/">▶ Play in your browser</a>
     <a class="btn ghost" href="#download">Download the game</a>
+    <a class="btn ghost" href="wiki/">Wiki and guides</a>
     <a class="btn ghost" href="#live">See who's playing</a>
   </div>
   <div class="livebar">
@@ -116,7 +118,22 @@
     <p class="lede">Ten giants, each bound to a lair in its own land. They do not wander. They wait.</p>
     <div class="rule"></div>
     <img class="bosswide" src="media/boss-forgeheart.jpg" alt="The Forgeheart, a world boss in the Emberlands" loading="lazy">
+    <p style="text-align:center; margin:0 0 20px"><a class="btn" href="wiki/#/find">Find every lair in your world</a></p>
     <div class="bosses" id="bossGrid"></div>
+  </section>
+
+  <section id="wiki">
+    <h2>Wiki and guides</h2>
+    <p class="lede">Lost, hungry, or wondering what to feed it? It is all written down.</p>
+    <div class="rule"></div>
+    <div class="cols guides">
+      <a class="card" href="wiki/#/find"><h3>Boss finder</h3>Type your world's seed and see every boss, town and sunken hall on a map.</a>
+      <a class="card" href="wiki/#/guide/first-day"><h3>Your first day</h3>From bare hands to a fire, a bed and a copper tool.</a>
+      <a class="card" href="wiki/#/beasts"><h3>Creatures</h3>Where they live, what they eat, what they drop and what they are good at.</a>
+      <a class="card" href="wiki/#/items"><h3>Items and recipes</h3>How to get each one, and everything it is used for.</a>
+      <a class="card" href="wiki/#/guide/pairing"><h3>Pairing and new species</h3>What your companions can become, with the real chances.</a>
+      <a class="card" href="wiki/"><h3>The whole wiki</h3>Twenty guides, and every land, fish, boat, spell and blueprint.</a>
+    </div>
   </section>
 
   <section id="gallery">
@@ -166,7 +183,7 @@
 </main>
 
 <footer>Aetheria is made by Chris (iviyst) with Muse. Free, no accounts, no servers to rent — players host each other.<br>
-<a href="https://github.com/iviyst/AETHERIA">The AETHERIA repository</a> · <a href="https://github.com/iviyst/AETHERIA/releases">All releases</a></footer>
+<a href="wiki/">Wiki and guides</a> · <a href="https://github.com/iviyst/AETHERIA">The AETHERIA repository</a> · <a href="https://github.com/iviyst/AETHERIA/releases">All releases</a></footer>
 
 <div id="lightbox"><img alt="Screenshot, large"></div>
 
@@ -199,18 +216,19 @@
 
   // ── world bosses ──
   const BOSSES = [
-    ['The Spore Crown', 'Mother of the Hollow Dark', 'Mushroom Hollow', 'Every mushroom in the hollow is one body. She is the part that learned to walk.'],
-    ['Cindermaw', 'Alpha of the Ember Wastes', 'Ember Wastes', 'The wastes have many hounds. They all walk behind one shadow.'],
-    ['The Pale Sentinel', 'Knight of the Drowned Gate', 'Shadow Lands', 'It still stands where the gate fell. It has never been told the war is over.'],
-    ['The Gemweaver Matriarch', 'Queen Under the Mountain', 'Crystal Caverns', 'Miners hear her weaving three valleys away. The wise ones turn back.'],
-    ['The Briarheart Ancient', 'The Rose That Walks', 'Deep Jungle', 'Cut one rose in its grove a hundred years ago, and it stood up.'],
-    ['The Rimeheart Colossus', 'Winter Standing Up', 'Frozen North', 'Travellers mistake it for a mountain. Once. The mountain opens its eyes.'],
-    ['The Veilmoth Queen', 'She Who Eats the Moonlight', 'Dream Boughs', 'She circles high, and the dust of her wings falls in slow veils.'],
-    ['The Forgeheart', 'The Volcano That Breathes', 'The First Forge', 'The first smiths did not build their forge here. They found it breathing, and built around it.'],
+    ['The Spore Crown', 'Mother of the Hollow Dark', 'Mushroom Wilderness', 'Every mushroom in the hollow is one body. She is the part that learned to walk.'],
+    ['Cindermaw', 'Alpha of the Ember Wastes', 'Emberlands', 'The wastes have many hounds. They all walk behind one shadow.'],
+    ['The Pale Sentinel', 'Knight of the Drowned Gate', 'Shadow Realm', 'It still stands where the gate fell. It has never been told the war is over.'],
+    ['The Gemweaver Matriarch', 'Queen Under the Mountain', 'Crystal Wilderness', 'Miners hear her weaving three valleys away. The wise ones turn back.'],
+    ['The Briarheart Ancient', 'The Rose That Walks', 'Ancient Jungle', 'Cut one rose in its grove a hundred years ago, and it stood up.'],
+    ['The Rimeheart Colossus', 'Winter Standing Up', 'Frozen Kingdom', 'Travellers mistake it for a mountain. Once. The mountain opens its eyes.'],
+    ['The Veilmoth Queen', 'She Who Eats the Moonlight', 'Dreaming Isles', 'She circles high, and the dust of her wings falls in slow veils.'],
+    ['The Forgeheart', 'The Volcano That Breathes', 'Emberlands', 'The first smiths did not build their forge here. They found it breathing, and built around it.'],
     ['The Aether Sentinel', 'Keeper of the High Rings', 'Celestial Highlands', 'It was built to guard the sky road. The road is gone. It guards the memory of it.'],
-    ['The Storm Wyrm', 'The River in the Sky', 'Waterfall Isles', 'Islanders leave fish on the falls for it. Not worship. Rent.'],
+    ['The Storm Wyrm', 'The River in the Sky', 'Storm Isles', 'Islanders leave fish on the falls for it. Not worship. Rent.'],
   ];
-  document.getElementById('bossGrid').innerHTML = BOSSES.map(([n, t, l, lore]) => `<div class="boss"><div class="land">${l}</div><h3>${n}</h3><div class="title">${t}</div><p class="lore">${lore}</p></div>`).join('');
+  const BOSS_AT = { 'The Spore Crown': 'spore_crown', Cindermaw: 'cindermaw', 'The Pale Sentinel': 'pale_sentinel', 'The Gemweaver Matriarch': 'gemweaver', 'The Briarheart Ancient': 'briarheart', 'The Rimeheart Colossus': 'rimeheart', 'The Veilmoth Queen': 'veilmoth', 'The Forgeheart': 'forgeheart', 'The Aether Sentinel': 'aether_sentinel', 'The Storm Wyrm': 'storm_wyrm' };
+  document.getElementById('bossGrid').innerHTML = BOSSES.map(([n, t, l, lore]) => `<a class="boss" href="wiki/#/boss/${BOSS_AT[n]}"><div class="land">${l}</div><h3>${n}</h3><div class="title">${t}</div><p class="lore">${lore}</p></a>`).join('');
 
   // ── gallery lightbox ──
   const lb = document.getElementById('lightbox'); document.querySelectorAll('.gallery figure').forEach((f) => (f.onclick = () => { lb.querySelector('img').src = f.querySelector('img').src; lb.style.display = 'flex'; })); lb.onclick = () => (lb.style.display = 'none');
