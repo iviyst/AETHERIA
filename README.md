@@ -8,6 +8,10 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 3.3 — Steel and Song
+
+Recorded sounds for steps, blades, tools, magic and weather, recorded voices for creatures, and 18 songs that follow where you are and what happens. Blows have weight: sparks, trails, marks and a push on the camera, each heavier for heavier weapons. Lava and frozen lakes no longer flicker when seen from a height.
+
 ## New in 3.2 — Deep Water
 
 Fishing in nine kinds of water with 66 original fish, twelve rods in five tiers, odds that are shown before you cast, a tackle dealer in every town, trading between players, boats you build and sail yourself, and very large fish that hunt. Nobody can dig or build in villages any more, and every blueprint can be walked straight into. The landscape is made three to four times faster.

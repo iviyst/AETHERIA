@@ -3,6 +3,23 @@
   "latest": "3.2.0",
   "updates": [
     {
+      "version": "3.3.0",
+      "date": "2026-12-27",
+      "title": "Steel and Song: real sound, music and hits you can feel",
+      "notes": [
+        "THE FLASHING LAKES ARE FIXED: lava lakes and frozen lakes no longer flicker between orange, white and blue when you look at them from a height. The sea underneath was showing through",
+        "REAL SOUND: footsteps on every kind of ground, blades, bows, blocks, mining, chopping, building, doors, water, magic, weather and menus are recordings now, where they used to be computer tones. Creatures have recorded voices too, each kind at its own pitch",
+        "18 SONGS that follow where you are and what happens: each land has its own choice of songs, and so do night, towns, caves, the sea, being under water, long fights and bosses. Between songs it goes quiet and you hear the land",
+        "PLACES SOUND LIKE PLACES: caves have a long echo, rooms a short one, mountains and forests answer from far off, and a wall between you and a sound muffles it",
+        "HITS YOU CAN FEEL: sparks, a mark where the blow landed, a trail behind the blade and a push on the camera, all heavier for heavier weapons. Critical hits and finishing blows stand out, and creatures flinch away from the side you hit",
+        "EVERY ELEMENT ITS OWN MARK: fire, frost, storm, nature and the rest each strike in their own colour. Arrows and spells burst where they land and arrows stay stuck for a while",
+        "YOU KNOW WHERE IT CAME FROM: when you are hurt, an arc on the screen points to who did it. Blocks and perfect blocks have their own flash and sound",
+        "MINING, CHOPPING AND FALLING TREES have chips, dust and weight of their own",
+        "RUMBLE in a controller, and on phones that play in the browser. Strong hits and Rumble each have a switch in Settings, and screen shake and flashes keep their own sliders. None of it changes damage",
+        "HELP TEXTS AND TIPS that still described how older versions worked have been put right"
+      ]
+    },
+    {
       "version": "3.2.0",
       "date": "2026-12-26",
       "title": "Deep Water: fishing, boats and what hunts beneath",

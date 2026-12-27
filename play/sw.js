@@ -1,12 +1,13 @@
-// Aetheria web app service worker — v3.2.0
+// Aetheria web app service worker — v3.3.0
 // The build fills in the version and the file list (see tools/build.mjs).
 //
 // The page itself is network first, so a new version is picked up on the next
 // visit. The game files have a hash in their names, so once saved they never
 // change and are served straight from the cache. Everything needed to play is
-// saved on the first visit, so the game also starts with no internet.
-const CACHE = 'aetheria-3.2.0';
-const FILES = ['./', 'manifest.webmanifest', "assets/chunk-OQYPHIIZ.js", "assets/game-XEBMBAK7.js", "assets/main-UDBY3WF2.js", "assets/style.css"];
+// saved on the first visit, so the game also starts with no internet. The songs are
+// saved when they are first heard.
+const CACHE = 'aetheria-3.3.0';
+const FILES = ['./', 'manifest.webmanifest', "assets/chunk-CGCPA5C7.js", "assets/game-KWIK2FSN.js", "assets/main-YVKWTCJB.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
@@ -29,7 +30,7 @@ const save = (req, res) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  if (/\/assets\/.+-[A-Z0-9]{8}\.js$/i.test(url.pathname)) {
+  if (/\/assets\/.+-[A-Z0-9]{8}\.(js|bin)$/i.test(url.pathname)) {
     e.respondWith(caches.match(e.request).then((hit) => hit ?? fetch(e.request).then((r) => save(e.request, r))));
     return;
   }
