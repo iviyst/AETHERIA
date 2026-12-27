@@ -3,6 +3,21 @@
   "latest": "3.4.0",
   "updates": [
     {
+      "version": "3.5.0",
+      "date": "2026-12-27",
+      "title": "Wings of the Wild: a whale with an island on its back, and five more",
+      "notes": [
+        "WINGS OF THE WILD: six new creatures of the sky. They take off, glide, circle and land wherever there is room, in every world, old and new. Look up before you look round",
+        "THE AETHER SKYWHALE (Mythical) carries an island on its back, with trees, a ruin and waterfalls. Land on it, walk about and travel with it; your companions come along. You can hear it sing from far off",
+        "THE CRYSTAL WYRM (Legendary) lives alone in the crystal lands and the high country. It leaves you be until you strike it, and then it fights from the air",
+        "THREE NEW COMPANIONS: the Moon Drakelet, out at night with stars on its wings; the Thorn Batling, which hunts at night and likes raw meat; and the Tidewing, which flies, swims and dives, and with a saddle carries you through the air",
+        "FED, NOT TAMED: the Skywhale, the Crystal Wyrm and the little Prism Hummingwing belong to nobody. Feed one, once a day, and it leaves you a gift",
+        "FULLER LANDS: an old mistake kept many herds of land animals from ever appearing. They are back, so there is more to meet, and more to hear",
+        "RAY LIGHT: the chips that fly when you break a block could not be seen on this graphics level. Now they can",
+        "THE WIKI has a page for each new creature: where it lives, what it eats and what it gives"
+      ]
+    },
+    {
       "version": "3.4.0",
       "date": "2026-12-27",
       "title": "Fire and Water: new light, lava and water",

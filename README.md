@@ -8,6 +8,12 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 3.5 — Wings of the Wild
+
+![A whale with an island on its back](media/skywhale.jpg)
+
+Six creatures of the sky, among them a whale with an island on its back that you can land on and travel with. Three of the six can be companions. The herds of land animals that an old mistake kept away are back.
+
 ## New in 3.4 — Fire and Water
 
 New light, lava and water. Lava is dark plates over glowing cracks, water runs from clear to turquoise to deep blue, shadows are clearer and the grey haze is gone. Blocks are drawn with their own surface again instead of as metal.
