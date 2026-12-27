@@ -8,6 +8,10 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 3.4 — Fire and Water
+
+New light, lava and water. Lava is dark plates over glowing cracks, water runs from clear to turquoise to deep blue, shadows are clearer and the grey haze is gone. Blocks are drawn with their own surface again instead of as metal.
+
 ## New in 3.3 — Steel and Song
 
 Recorded sounds for steps, blades, tools, magic and weather, recorded voices for creatures, and 18 songs that follow where you are and what happens. Blows have weight: sparks, trails, marks and a push on the camera, each heavier for heavier weapons. Lava and frozen lakes no longer flicker when seen from a height.

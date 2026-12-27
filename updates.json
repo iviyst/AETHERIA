@@ -3,6 +3,21 @@
   "latest": "3.3.0",
   "updates": [
     {
+      "version": "3.4.0",
+      "date": "2026-12-27",
+      "title": "Fire and Water: new light, lava and water",
+      "notes": [
+        "LAVA LOOKS MOLTEN: dark plates drift on glowing cracks, and the ground beside it is lit orange. It used to be one flat orange sheet",
+        "DEEP WATER: clear at the edge, then turquoise, then deep blue. The shore and the sky mirror in it, waves break into foam at the edge, and the sun no longer blinds you on it",
+        "NEW LIGHT: a stronger sun, clearer shadows and light that bounces off the ground. Sunrise and sunset have colours of their own, and low sun shines in shafts through trees and past mountains",
+        "CLEARER VIEWS: the purple-grey haze is gone. Far mountains turn blue with distance and keep their colour, and the clouds are softer",
+        "AN OLD MISTAKE PUT RIGHT: the game read each block's settings one place off, so nearly all ground was drawn as if it were metal. Stone, wood, sand and snow now look like themselves, sun shines through leaves, and ice, crystal and metal mirror the sky",
+        "NIGHT: the straight line that cut through the northern lights is gone, and glowing crystals show their colour and their edges, where they used to be plain white",
+        "RAY LIGHT: shade under trees and beside walls is lit by light that has bounced more than once, so it is softer and shows its colours",
+        "All five graphics levels have the new look; the lower ones leave out extras such as sun shafts. It takes a little more work to draw: if the game runs less smoothly than before, choose a lower graphics level in Settings"
+      ]
+    },
+    {
       "version": "3.3.0",
       "date": "2026-12-27",
       "title": "Steel and Song: real sound, music and hits you can feel",
