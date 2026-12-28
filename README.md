@@ -8,6 +8,12 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 4.1 — One of Every Kind
+
+![Some of the new creatures](media/every-kind.jpg)
+
+Thirty-eight new creatures, one for every kind of body the world still lacked: griffins, drakes, people of clockwork and stone, jellyfish and a finned serpent, sprites, moles and frogs with wings. The Prism Seadrake carries you under water. The Willow Colossus, the tenth giant, has a meadow you can stand on while it drifts.
+
 ## New in 4.0 — Good Company
 
 ![Creatures of the new kind](media/creatures-new.jpg)

@@ -1,4 +1,4 @@
-// Aetheria web app service worker — v4.0.0
+// Aetheria web app service worker — v4.1.0
 // The build fills in the version and the file list (see tools/build.mjs).
 //
 // The page itself is network first, so a new version is picked up on the next
@@ -6,8 +6,8 @@
 // change and are served straight from the cache. Everything needed to play is
 // saved on the first visit, so the game also starts with no internet. The songs are
 // saved when they are first heard.
-const CACHE = 'aetheria-4.0.0';
-const FILES = ['./', 'manifest.webmanifest', "assets/chunk-AMLCNYEA.js", "assets/game-MTYPN4PC.js", "assets/main-LMWTIEJP.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
+const CACHE = 'aetheria-4.1.0';
+const FILES = ['./', 'manifest.webmanifest', "assets/chunk-TPHM5FDF.js", "assets/game-AHQ333OL.js", "assets/main-DBYHJAXY.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
