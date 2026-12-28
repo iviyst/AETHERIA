@@ -8,11 +8,19 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 4.0 — Good Company
+
+![Creatures of the new kind](media/creatures-new.jpg)
+
+Every creature has a new body, the ones players already have included, and twenty-two kinds are new, nine of them giants. Young come in eggs and take after both parents. Players found clans, raise a banner and build a base together. The bone flute opens a wheel of orders, up to raiding the base of a clan you are at war with. Lakes and seas are deep now, the wild is more dangerous, and rare creatures are harder to win.
+
+Worlds that would be empty can have bots: players run by the game, who live by the same rules as people. They say so when asked, and the list of open games shows which worlds have them.
+
 ## New in 3.5 — Wings of the Wild
 
 ![A whale with an island on its back](media/skywhale.jpg)
 
-Six creatures of the sky, among them a whale with an island on its back that you can land on and travel with. Three of the six can be companions. The herds of land animals that an old mistake kept away are back.
+The first six creatures of the sky, among them a whale with an island on its back that you can land on and travel with. Three of the six can be companions. The herds of land animals that an old mistake kept away are back.
 
 ## New in 3.4 — Fire and Water
 

@@ -3,6 +3,30 @@
   "latest": "3.5.0",
   "updates": [
     {
+      "version": "4.0.0",
+      "date": "2026-12-27",
+      "title": "Good Company: new bodies for every creature, eggs, clans, raids and bots",
+      "notes": [
+        "EVERY CREATURE HAS A NEW BODY: all of them were modelled again, each from its own bones, so that a stag, a drake and a golem no longer share one shape. The companions you have change too, and so do their mixed young. They keep their names, levels and tiers",
+        "TWENTY-TWO NEW KINDS from Wings of the Wild: stags, lynxes and boars of crystal, moths, rays and a beetle as big as a cart, the winged Stormtalon, and nine giants, from the Worldshell with a forest on its back to the Sunfire Phoenix",
+        "HARDER TO WIN: a common creature still takes a snack. The rarer it is, the more meals and the finer treats it wants, and the fierce ones have to be worn down before they eat from your hand",
+        "WILD CREATURES ARE A MATCH FOR YOU: they are tougher further from home, they use skills of their own, and here and there an alpha leads the herd. The colour of its level tells you what you are walking into",
+        "FAMILIES THAT MAKE SENSE: young ones take after both parents. Two that walk upright have a child that walks upright. Hearts show how well two suit each other, and what may come of it, before you pair them",
+        "EGGS: young come in an egg that shows a little of what is inside. Put it where it likes to lie, keep it company and look after it when it stirs, and the young one starts stronger. A family tree remembers who came from whom",
+        "CLANS: found one or join one with the ; key, choose its name, colour and sign, and raise a banner. The land round it is yours. Mark out a house, a hall or a castle there and build it together",
+        "THE BONE FLUTE opens a wheel of orders, for all your companions or a single one: come, stay, guard, protect me, hunt, stay neutral, attack this one, raid that base. Hold it and right click, or press the ' key",
+        "FIGHTS BETWEEN PLAYERS now include everybody's companions, and clans at war can raid each other's bases. A horn warns the owners first, nobody can be raided while they are away, and a clan can rebuild what fell from its own outline",
+        "BOTS: players run by the game can live in your world. They chop, craft, build, tame, ride, trade, found clans, make friends and enemies, and write in the chat. They follow the same rules as you and never use a microphone. Ask one whether it is a bot and it says so. If somebody writes about real trouble, they stop joking and tell them where to turn, though they do not catch every hint and cannot help the way a person can. You choose how many there are and whether they fight, and the list of open games says which worlds have them",
+        "DEEPER WATER: lakes go down to thirty metres and seas to eighty-five, so what lives there has room. Piers and whatever you built in the water stand as they stood",
+        "YOUR OLD WORLDS open as they were. Bots and raids are off in them until you switch them on under Rules of this world",
+        "IN THE WATER: land animals swim at the top instead of walking along the bottom, and sea animals no longer turn up in the grass",
+        "YOUR COMPANIONS NO LONGER HURT YOU: those that stamp, spit or burst with their element used to strike the very player they fought for. Now they strike whoever they are fighting. Rushes and webs of wild creatures, which used to pass through players, now reach them",
+        "A CREATURE BOOK WITH PICTURES: the journal shows a portrait of every kind you have met, and says once how companions grow instead of repeating it on each page",
+        "TIGHT WALLS: the Stone Keep, the Castle and thirteen more blueprints let daylight in between their storeys. A new building piece closes the gaps, and buildings that stand already get it when you open their world",
+        "SMALLER THINGS: glowing dots no longer flicker on thin feathers and wings, menus fit small phones better, trades no longer leave an empty window behind, a full stable opens at once and keeps its pictures, and the wiki has new pages on eggs, clans, bots, the flute and raids"
+      ]
+    },
+    {
       "version": "3.5.0",
       "date": "2026-12-27",
       "title": "Wings of the Wild: a whale with an island on its back, and five more",
