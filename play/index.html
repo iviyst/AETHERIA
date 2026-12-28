@@ -17,6 +17,22 @@ if (location.protocol.startsWith('http')) {
     document.body.append(b);
   });
   addEventListener('appinstalled', () => document.getElementById('install-aetheria')?.remove());
+
+  // iPhone and iPad never fire beforeinstallprompt, so say how to install.
+  const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  let dismissed = false;
+  try { dismissed = localStorage.getItem('aetheria.iosHint') === 'off'; } catch {}
+  if (apple && !installed && !dismissed) addEventListener('DOMContentLoaded', () => {
+    const d = document.createElement('div'); d.id = 'ios-install';
+    d.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:99;width:min(360px,calc(100vw - 28px));box-sizing:border-box;display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:12px;border:1px solid #c9a227;background:#141830;color:#f0d060;font:600 14px/1.4 system-ui;box-shadow:0 4px 18px rgba(0,0,0,.5)';
+    const t = document.createElement('span'); t.textContent = 'Install Aetheria: tap Share, then Add to Home Screen. Do it before you start a world, as saves may not move over.';
+    const x = document.createElement('button'); x.textContent = '\u2715'; x.setAttribute('aria-label', 'Close');
+    x.style.cssText = 'flex:none;width:36px;height:36px;border:0;background:none;color:inherit;font:inherit;font-size:18px;cursor:pointer';
+    x.onclick = () => { d.remove(); try { localStorage.setItem('aetheria.iosHint', 'off'); } catch {} };
+    d.append(t, x); document.body.append(d);
+    setTimeout(() => d.remove(), 20000); // never left over the touch controls
+  });
 }
 </script>
 <script type="module" crossorigin src="./assets/main-LMWTIEJP.js"></script>
