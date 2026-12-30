@@ -3,6 +3,25 @@
   "latest": "4.1.0",
   "updates": [
     {
+      "version": "4.1.1",
+      "date": "2026-12-30",
+      "title": "Lines in the Water: clear voices, visible bobbers, and glowcaps for nearly every creature",
+      "notes": [
+        "VOICE CHAT REBUILT: voices no longer cut out, wobble or crackle when somebody's game stutters or loads land. They run on their own sound path now, apart from the game's sounds and music, and long sentences are no longer swallowed",
+        "CHOOSE YOUR MICROPHONE: press F2, or open Players in the menu, and pick the one to use. If it is unplugged or a wireless headset falls asleep, it comes back by itself",
+        "FOR HEADSETS THAT SOUND BAD: some make every sound on the computer worse while their microphone is on. Pick another microphone, or choose Hold to talk with \"Microphone on only while I hold the key\", and the game sounds right again whenever you are not talking",
+        "GLOWCAPS FOR NEARLY ALL: a glowcap wins over every creature up to Epic again, bite by bite. Fierce ones still have to be worn down first, a treat now counts double, and only Legendary and Mythical creatures insist on theirs",
+        "FISHING SHOWS AGAIN: since 3.3.0 your own rod, line and bobber were not drawn, only those of other players. Now the rod swings, the line runs out, the reel turns, the rod bends in a fight, and you hold up what you caught",
+        "SEE THE BITE: the bobber stays easy to see however far you cast. It dips on a nibble, and at a bite it goes right under, with rings on the water around it",
+        "COMPANIONS OF GUESTS: if you play in somebody else's world, you can send your companions to rest, call them out, help up one that has fallen, and see all of them in your stable. In 4.1.0 these wishes never reached the host. Nothing was lost: they are all still there",
+        "FALLEN COMPANIONS LIE WITHIN REACH: one that falls in a cave or on a slope no longer ends up inside the rock when you call it, and a big flier that falls lands on the ground instead of hanging in the air",
+        "ADD A FRIEND: press F2, or open Players in the menu, and choose Add friend. The other one has to accept. Friends have a heart in the list, and they find each other again the next time they play in that world",
+        "WORK GOES ON: companions with a task keep it while the player they belong to is away",
+        "EGGS STAY IN THE NEST when a world is loaded while four companions are out",
+        "JOINING A WORLD no longer mixes up what the host is crafting with what you are crafting, and it no longer hands over hidden codes of other players"
+      ]
+    },
+    {
       "version": "4.1.0",
       "date": "2026-12-28",
       "title": "One of Every Kind: thirty-eight new creatures, and a ride under the sea",
