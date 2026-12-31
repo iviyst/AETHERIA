@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "kind": "moonshine",
+ "name": "Moonshine tiny, English",
+ "encoder": "listen.onnx",
+ "decoder": "write.onnx",
+ "tokenizer": "words.json",
+ "runtime": {
+  "script": "run.mjs",
+  "glue": "glue.mjs",
+  "wasm": "run.wasm"
+ },
+ "start": 1,
+ "end": 2,
+ "heads": 8,
+ "size": 36,
+ "perSecond": 6.5,
+ "bytes": 43383140,
+ "stamp": "85e703ecac"
+}

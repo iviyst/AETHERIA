@@ -3,6 +3,37 @@
   "latest": "4.1.1",
   "updates": [
     {
+      "version": "4.2.0",
+      "date": "2026-12-30",
+      "title": "The Big Catch: new fishing, 21 rods, tackle shops in every town, smarter bots, and raiders with camps of their own",
+      "notes": [
+        "FISHING, MADE NEW: hold Use and let go on the brass mark to cast. While you wait, rings close on the water: hit one and the bite comes sooner. With the fish on, hold Use and your part of the bar slides right, let go and it slides left. Keep the fish inside it until the line is in. Every rod handles in its own way",
+        "TWENTY-ONE RODS, NO TWO ALIKE: every rod has its own look, sounds and movements, and the better it is the more it glows. From Specialist rods on, a perfect cast sets off a show of its own: a sea serpent leaps over your float, a ghost ship rises, the night sky opens",
+        "FAR OUT TO SEA: on the sea and on big lakes you throw as far as 150 metres. A light stands on your float with the distance over it, and an arrow points to it when you look away",
+        "LINE THAT GLOWS: six kinds of fishing line, each stronger than the last. The better ones shine amber, green, blue or gold, so you see where your line runs, also at night",
+        "A TACKLE SHOP ON THE SQUARE OF EVERY TOWN, with a giant fish on the roof, open day and night. It sells every rod, line and bait that money can buy. All but the simplest rods ask for a level, and some for a small quest as well. A small fish on your map marks the shop in every town you have been to. All other shopkeepers stay at their counters from 7 to 21 now, and signposts show the way",
+        "DIG FOR BAIT: use a shovel on natural ground and now and then you turn up a worm, a leech, a grub, a glowing beetle or, very rarely, a golden worm",
+        "MORE TO CATCH: fifteen strange colours, giants, perfect catches, an angler level, runes for your rod, jobs at every tackle dealer, crab pots, and nights when the stars fall into the water. Nine rods are never sold: four wait along the Long Road, five are hidden, and bottle maps lead to them",
+        "FIND EACH OTHER: share your place on the map with friends, your clan or everyone, or for just five minutes. Going straight to another player is gone. Ask a bot \"where are you?\": friends and clan mates mark it on your map, strangers need not",
+        "SMARTER BOTS: they have moods with reasons, and remember for days who was kind and who was not. They understand far more of what you write, make all their own tools, bows, arrows, food and medicine, look for better gear, and go after a world boss when they have friends with them",
+        "BOTS TAME COMPANIONS: they pick a creature they can manage, wear it down, feed it and take it along, and it fights at their side. For everybody, glowcaps and redcaps win over most creatures again",
+        "BOTS TAKE ORDERS: leaders and officers of a clan can write \"attack\", \"defend the base\", \"watch out for\", \"raid\", \"scout\", \"bring me 20 wood\" and more. Friends can ask for the same, and the bot decides. Standing orders are on the clan page",
+        "HELP, BOTH WAYS: write \"help\" and friends and clan mates near you come. Bots ask for help too, with a fight, food, a wound or a boss, and they do not forget who came",
+        "BOTS GO FISHING: whoever of them has a rod and water near the house stands at the shore now and then, by day",
+        "SOME BOTS LIKE A FIGHT: about one in five. They say so before they strike. They leave you alone below level 5, when you are badly hurt, in a town or while you build, and when you write \"leave me alone\". You can switch it off under Rules of this world",
+        "RAIDERS: four bands of bots gone bad, each with a camp, colours and manners of its own. They live like all other bots, but they steal at night, ask for toll on the road, hunt lone travellers and raid bases, clans and towns. A horn gives you forty seconds before they come for your base. Now and then a bot that is no player's friend goes over to them, and some come back",
+        "THE LAW: towns defend themselves. A bell rings, the folk run home and the watch runs at the raiders, by day and by night. Whoever is caught is led off to a cell. A board on every square shows who is wanted, and pays you in marks when you bring one down, wherever it was",
+        "GET YOUR THINGS BACK: raiders never empty a chest, and what they carry off lies in the chest of their camp. Smoke stands over the camp by day. Sneak in or fight your way in, pry the chest open, pull down their banner, and that band is gone for an hour and a half of play. Another may come sooner",
+        "PUT IT UP AGAIN: whatever falls in a raid, by raiders or by other players, stands in outline while you hold a hammer. Press Use on a piece and it stands again for half its cost, on clan land for nothing",
+        "YOUR CHOICE: raiders leave you alone below level 5, in your first fifteen minutes, while you are asleep or away, and for at least twenty minutes when you write \"leave me alone\". Press ; and choose Raiders, or open Rules of this world, for none, one band or two. In a world from before they come only if its bots were allowed to start fights",
+        "BUILD A CAMP OF YOUR OWN: fifteen new pieces under Camp in the build menu, among them four tents, a wagon, a palisade with a gate, a watchtower, a toll bar, and bell strings that ring when somebody walks into them",
+        "SPEAK TO BOTS: switch on \"Bots understand my voice\" in the settings, hold the talk key and say \"Bramble, follow me\". They answer in the chat. It works without the internet: your voice never leaves your computer. In the browser and the Windows version",
+        "BLUEPRINTS COST FAR LESS: a whole building takes a part of what its pieces would one by one, in any wood, stone or metal, and hardly anything rare",
+        "UPDATES BY THEMSELVES: from this version on the Windows game fetches new versions while you play and puts them in place when you close it. You can switch that off in the settings. In the browser a reload is enough. On Android you load the new one from the page. To get THIS version, download it once by hand from the page",
+        "ALSO FIXED: \"Something large is circling\" is only said of what really is large. Bots judged anybody in armour as far stronger than they were, waited beside a friend until the time ran out when they wanted to give something, and began duels facing the wrong way"
+      ]
+    },
+    {
       "version": "4.1.1",
       "date": "2026-12-30",
       "title": "Lines in the Water: clear voices, visible bobbers, and glowcaps for nearly every creature",

@@ -8,6 +8,18 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 4.2 — The Big Catch
+
+![Twenty-one rods, no two alike](media/rods.jpg)
+
+Fishing is made new: cast on the brass mark, hit the rings, and keep the fish inside your part of the bar. There are 21 rods, six kinds of line, bait to buy or to dig for, and a tackle shop on the square of every town. From Specialist rods on, a perfect cast is a show of its own.
+
+Bots tame companions, take orders from their clan, help and ask for help, and understand your voice on your own computer. You can share your place on the map. Blueprints cost far less, most creatures take glowcaps and redcaps again, and on Windows the game keeps itself up to date.
+
+![The camps of the four bands of raiders](media/raiders.jpg)
+
+Some bots have gone bad: raiders in four bands, with camps, toll on the road and raids on bases, clans and towns. A horn warns you first, and what they carry off can be fetched from their camp. The towns have a watch, cells and a Wanted board that pays for each of them. A rule of the world switches them off.
+
 ## New in 4.1 — One of Every Kind
 
 ![Some of the new creatures](media/every-kind.jpg)
