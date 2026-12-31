@@ -1,6 +1,6 @@
 {
   "drive": "https://drive.google.com/drive/folders/1St4UgifvCIhBl3iK_Ady3ZmHitLyHCTX?usp=sharing",
-  "latest": "4.1.1",
+  "latest": "4.2.0",
   "updates": [
     {
       "version": "4.2.0",
@@ -297,5 +297,23 @@
       "title": "Play from anywhere — online games, world bosses and the taming guide",
       "version": "2.8.0"
     }
-  ]
+  ],
+  "release": {
+    "version": "4.2.0",
+    "files": {
+      "setup": {
+        "bytes": 176263277,
+        "sha256": "c10d46f258f434b9697caf2c9d819699cc5591c3d2f9e221ed700b31f5461f1f"
+      },
+      "portable": {
+        "bytes": 165442891,
+        "sha256": "a74778b22dc31bbad42b10bcff0aa93c9a35e95b77554ce3818352c47a0feaf2"
+      },
+      "android": {
+        "bytes": 41481087,
+        "sha256": "c9353d809b71674918a31a0cd8aba4ebebbf08d1ea7c3b21785416c867eafe20"
+      }
+    },
+    "sign": "JQaAZGSlM+M+ys6JuicscwOFz0Y+qGhG//XBgQ6npcZpefm8857w1dNLRPCOUfM7lJCpGBQHOw0KCvf89LaZeosg/ayzY1/s630tR1xBnA8NNoc5/GtyGVB9sIeOVatgkeuvDswCTZzoz8J4HWDPt5//Ps5i9HSWRNR3IF6KefRbdgixM8LjKeUcXs6nPozgF9SvGe5mCkT6qK1vv4lUgUt39DlorCzIsiXy0MELOn5KZ9XqpBWCDcWpb5xSsFteYikWY3lXIOmNRPBJqg7BYvOzd82u1DWziHXlyF8jSbBg79qJiOr0vG0+YjfT/EbqL3btjqE52Cw7RvtKT6mVV1AgxT0igKfVhGokgzhmqVFoQcPlOxagLHZrmBRBsgX34oxmdbSgXjbssz+dnanmIr/hgQ2oAgSgQQ8zLhp5JMbKnYDyFUI3LEtt4pJsvFt3fHs8KiEoogbApozuf07LPyBQVh3HpwzS9UN3iFbyn1+PzEGfhk1PEsxvP19yexM/"
+  }
 }
