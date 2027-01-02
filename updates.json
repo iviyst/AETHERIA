@@ -3,6 +3,17 @@
   "latest": "4.3.0",
   "updates": [
     {
+      "version": "4.4.0",
+      "date": "2027-01-01",
+      "title": "Bots With Real Voices: ten natural voices that run on your own computer",
+      "notes": [
+        "NATURAL VOICES: bots no longer sound like a screen reader. They speak with ten natural voices, six women and four men, each bot with its own pitch and pace, and the same bot always sounds the same",
+        "HEARD FROM WHERE THEY STAND: a bot on your left is heard on the left, and it gets louder or softer while it speaks when one of you moves",
+        "ON YOUR OWN COMPUTER: the voices are part of the Windows game. In the browser about 42 MB are fetched once and kept; a phone asks first, in Settings. Nothing the bots or you say is sent anywhere",
+        "YOUR CHOICE: switch off \"Natural voices for bots\" in Settings and the voices of your system speak as before. A computer that is too slow does that by itself. In the Android app bots still only write"
+      ]
+    },
+    {
       "version": "4.3.0",
       "date": "2027-01-01",
       "title": "A Base for Everybody: clan base and vaults, bots that hear you and answer aloud, and every chest counts",
@@ -316,21 +327,21 @@
     }
   ],
   "release": {
-    "version": "4.3.0",
+    "version": "4.4.0",
     "files": {
       "setup": {
-        "bytes": 176289120,
-        "sha256": "a0c6b1eedb0026e7c667806dd644c7ca281c510b553ec74470cf4173e6b3f42c"
+        "bytes": 197760820,
+        "sha256": "40514d5f0ab89acb22f6841aacb6daad35c1fa838b518eb5420e03a9b7419b4e"
       },
       "portable": {
-        "bytes": 165459442,
-        "sha256": "0be22200cb85b5bc03d43387a69fb5abc8ea826357aca540e3ab30fb6caca134"
+        "bytes": 186891240,
+        "sha256": "02e7182e6cfd7087059ea3278af73c7697adcc65a002f9ddcc0e608c6cbe3a1d"
       },
       "android": {
-        "bytes": 41504211,
-        "sha256": "4c5ffeab26c52ce62d5c36258417c8853bd357644a5f9978919d1699ad2780df"
+        "bytes": 41512647,
+        "sha256": "2a75608539c70f400f0be507696e179f720975562bb9bdb66f1ca17122f75e28"
       }
     },
-    "sign": "Ml5DnooAl9eL3UnNBVdXoCtO5o69OWNCr0Jhg4YzeDFZJwH7OW5Gz2W/1NuPqjXCrtdJZ8PRjF9/z1KCSizU32IGo3XEkr9pReYutlhuS+ZOq0QJYhPXiV8h0FTzci+/JETKCN1tZpBUOUGnUqoAjWgdrIh491/+Dn2AAEO5TRpI75M0v/HZrFwxvr8Dq9AopKXf5wl0z3LLZC9Wqh9pOb+dAb283DcOHlLr3V3n49iDeH7V7WmKgcrkVjtIOTYR+9eMvCqezaQpSUjfpi/zqZhzZJalJLKNmFY+PceujDfxD9DLOkleVxE+qJQjC3XUZJ/oSxneU01MaGEM60vXCWjF5/JLaYCr3/2cSvp6X+SiqFoSBuEU1BS187p81aDNc1mW2x02b7yGyfL+2HdYYjrnVZwvrOISyrkq3u0gtrav9LPwpr0eTctcp1HTQTdG2MgOflQp33WeRVkz4AclegLDc7I//gWFvZ9oxPiqjClQc1DCXoTJdZBrrxxR5rYk"
+    "sign": "kIQ1Cv8upWoy1cq+OuEch+QaynkdUORkwGvaJmzq/LwmmIvrpqXRDc9iVaEMjmXhXFQYDZFbbwjXvHfPAT0DAfmnrchB7p74HEdO1XOISUHLab9LCODYuMlOmeCJoIwqyaXCyZjSrgJLGfekWltatNmCdFWxCwXVZGYdRPUUh8cRABtGLZOOc0cRxbRKshq5CGzG3hyl0/zCGit9yVU2wSTELjoDO5rKnfzBmHUvF+aLPz8xQHg4O8QVgMbo+lwsZQmaPSPhkKsnOgjoTdOXMXe1u+zfEGWv7koXOjZzyP4XGoV51vK5YfD6p+R3ZZuUeg2o5rd5AF06w0KUvp39oaXiOMzQt33gUtM8rcDy8KdMRg/vNAML6S3kdHzisQ8j4hZ1U2WyXvzb5zaOllqsl4dZqxJ3k278wxwbsN4fBcjosZOk292gvz1N3MvPJh4+wH6Xcx/zZds6cTQNzY9ZI1T5VAI9SYzm+SAn1mJDQtF5lirVOs6qvTZ5xs0dAtmn"
   }
 }

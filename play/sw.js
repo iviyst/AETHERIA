@@ -1,15 +1,15 @@
-// Aetheria web app service worker — v4.3.0
+// Aetheria web app service worker — v4.4.0
 // The build fills in the version and the file list (see tools/build.mjs).
 //
 // The page itself is network first, so a new version is picked up on the next
 // visit. The game files have a hash in their names, so once saved they never
 // change and are served straight from the cache. Everything needed to play is
 // saved on the first visit, so the game also starts with no internet. The songs are
-// saved when they are first heard, and so are the files of the speech model (ears/),
+// saved when they are first heard, and so are the files of the speech model (ears/) and the bots' voices (voices/),
 // in a cache of their own: they are large, and a new version of the game seldom changes them.
-const CACHE = 'aetheria-4.3.0';
+const CACHE = 'aetheria-4.4.0';
 const EARS = 'aetheria-ears';
-const FILES = ['./', 'manifest.webmanifest', "assets/chunk-4EGITIDK.js", "assets/game-7DSCKV5F.js", "assets/main-XKNN35SF.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
+const FILES = ['./', 'manifest.webmanifest', "assets/chunk-BE4NHRB6.js", "assets/game-CZ7ELPZM.js", "assets/main-PHGWKSOJ.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
@@ -36,8 +36,8 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(caches.match(e.request).then((hit) => hit ?? fetch(e.request).then((r) => save(e.request, r))));
     return;
   }
-  // Only ears.json itself is asked for anew each time: it says which files and which edition of them (?v=) belong to it.
-  if (/\/ears\/[^/]+$/.test(url.pathname) && !url.pathname.endsWith('/ears.json')) {
+  // Only ears.json and voices.json themselves are asked for anew each time: they say which files and which edition of them (?v=) belong to them.
+  if (/\/(?:ears|voices)\/[^/]+$/.test(url.pathname) && !/\/(?:ears|voices)\.json$/.test(url.pathname)) {
     e.respondWith(caches.open(EARS).then(async (c) => {
       const hit = await c.match(e.request); if (hit) return hit;
       const r = await fetch(e.request);
