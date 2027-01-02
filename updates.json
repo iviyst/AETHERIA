@@ -3,6 +3,23 @@
   "latest": "4.2.0",
   "updates": [
     {
+      "version": "4.3.0",
+      "date": "2027-01-01",
+      "title": "A Base for Everybody: clan base and vaults, bots that hear you and answer aloud, and every chest counts",
+      "notes": [
+        "BOTS HEAR YOU: switch on \"Bots understand my voice\" in Settings and talk. With an open microphone you just speak, otherwise hold U. The bot next to you, or the one you look at, answers without hearing its name first. Before, they waited for a key or their name, and mostly said nothing",
+        "BOTS ANSWER ALOUD: each one has a voice of its own, and you hear it from where it stands. Switch and loudness are in Settings. Everything is made on your own computer and nothing you say leaves it. In the Android app bots can only write",
+        "CLAN BASE: a whole base as one blueprint, behind one wall with four towers: hall, vault, workshop, kitchen and a camp for companions. Aim near your clan banner and it sets itself round it. A Clan Hall and a Clan Vault can be built on their own as well",
+        "VAULTS: the Base Vault holds 240 stacks, the Clan Vault 360. Search them, put them in order with one button, store everything but your belt. A vault can only be taken down when it is empty. The Clan Vault wears your clan's colours and keeps a book of who put in and took out what",
+        "EVERY CHEST COUNTS: crafting, building, mending and evolving take materials from every chest of your base, up to 64 metres away. Companions at work do the same",
+        "NO WORKBENCH TO BUILD: every piece and every blueprint can be built anywhere. Tools, food and gear are still made at their stations",
+        "BOTS MOVE IN: bots of your clan bring their beds to the clan's land, build there and share what they gather. Say \"move in\" and they come sooner",
+        "AS MANY WORKERS AS YOU LIKE: any number of companions can work at a camp, and one button sends everybody from the stable",
+        "FALLEN COMPANIONS: anybody can help up a companion that is down. When it belongs to a raider, you then choose to keep it or to send it back. Raiders and bots now come back for their own",
+        "ROOM TO BUILD: a blueprint clears the trees and boulders where it goes up"
+      ]
+    },
+    {
       "version": "4.2.0",
       "date": "2026-12-30",
       "title": "The Big Catch: new fishing, 21 rods, tackle shops in every town, smarter bots, and raiders with camps of their own",
@@ -299,21 +316,21 @@
     }
   ],
   "release": {
-    "version": "4.2.0",
+    "version": "4.3.0",
     "files": {
       "setup": {
-        "bytes": 176263277,
-        "sha256": "c10d46f258f434b9697caf2c9d819699cc5591c3d2f9e221ed700b31f5461f1f"
+        "bytes": 176289120,
+        "sha256": "a0c6b1eedb0026e7c667806dd644c7ca281c510b553ec74470cf4173e6b3f42c"
       },
       "portable": {
-        "bytes": 165442891,
-        "sha256": "a74778b22dc31bbad42b10bcff0aa93c9a35e95b77554ce3818352c47a0feaf2"
+        "bytes": 165459442,
+        "sha256": "0be22200cb85b5bc03d43387a69fb5abc8ea826357aca540e3ab30fb6caca134"
       },
       "android": {
-        "bytes": 41481087,
-        "sha256": "c9353d809b71674918a31a0cd8aba4ebebbf08d1ea7c3b21785416c867eafe20"
+        "bytes": 41504211,
+        "sha256": "4c5ffeab26c52ce62d5c36258417c8853bd357644a5f9978919d1699ad2780df"
       }
     },
-    "sign": "JQaAZGSlM+M+ys6JuicscwOFz0Y+qGhG//XBgQ6npcZpefm8857w1dNLRPCOUfM7lJCpGBQHOw0KCvf89LaZeosg/ayzY1/s630tR1xBnA8NNoc5/GtyGVB9sIeOVatgkeuvDswCTZzoz8J4HWDPt5//Ps5i9HSWRNR3IF6KefRbdgixM8LjKeUcXs6nPozgF9SvGe5mCkT6qK1vv4lUgUt39DlorCzIsiXy0MELOn5KZ9XqpBWCDcWpb5xSsFteYikWY3lXIOmNRPBJqg7BYvOzd82u1DWziHXlyF8jSbBg79qJiOr0vG0+YjfT/EbqL3btjqE52Cw7RvtKT6mVV1AgxT0igKfVhGokgzhmqVFoQcPlOxagLHZrmBRBsgX34oxmdbSgXjbssz+dnanmIr/hgQ2oAgSgQQ8zLhp5JMbKnYDyFUI3LEtt4pJsvFt3fHs8KiEoogbApozuf07LPyBQVh3HpwzS9UN3iFbyn1+PzEGfhk1PEsxvP19yexM/"
+    "sign": "Ml5DnooAl9eL3UnNBVdXoCtO5o69OWNCr0Jhg4YzeDFZJwH7OW5Gz2W/1NuPqjXCrtdJZ8PRjF9/z1KCSizU32IGo3XEkr9pReYutlhuS+ZOq0QJYhPXiV8h0FTzci+/JETKCN1tZpBUOUGnUqoAjWgdrIh491/+Dn2AAEO5TRpI75M0v/HZrFwxvr8Dq9AopKXf5wl0z3LLZC9Wqh9pOb+dAb283DcOHlLr3V3n49iDeH7V7WmKgcrkVjtIOTYR+9eMvCqezaQpSUjfpi/zqZhzZJalJLKNmFY+PceujDfxD9DLOkleVxE+qJQjC3XUZJ/oSxneU01MaGEM60vXCWjF5/JLaYCr3/2cSvp6X+SiqFoSBuEU1BS187p81aDNc1mW2x02b7yGyfL+2HdYYjrnVZwvrOISyrkq3u0gtrav9LPwpr0eTctcp1HTQTdG2MgOflQp33WeRVkz4AclegLDc7I//gWFvZ9oxPiqjClQc1DCXoTJdZBrrxxR5rYk"
   }
 }

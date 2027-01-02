@@ -243,3 +243,6 @@ p.clan { display: block; color: #aef0b4; } p.clan::before { content: 'Clan'; dis
 /* while raiders ask something the row for microphone, chat and players makes room for the card. It stays in reach: a word in the chat is an answer too */
 .touch:has(:is(#rgask, #rghint):not([hidden])) #netb { left: auto; right: calc(14px + env(safe-area-inset-right)); top: calc(4px + env(safe-area-inset-top)); } @media (max-width: 500px) { .touch:has(:is(#rgask, #rghint):not([hidden])) #netb { top: calc(101px + env(safe-area-inset-top)); } .touch:has(:is(#rgask, #rghint):not([hidden])) #quest { visibility: hidden; } }
 @media (max-width: 560px) { :is(#rgask, #rghint) { flex-wrap: wrap; top: calc(150px + env(safe-area-inset-top)); width: 92vw; } #rgask .acts, #rghint .acts { display: flex; flex-wrap: wrap; width: 100%; } .rtop > .crest { width: 48px; height: 60px; } .rtop { gap: 10px; } }
+/* the window of a base vault: a line to search and to put in order above its many places */
+.row.store { align-items: center; gap: 8px; flex-wrap: wrap; } .row.store input { flex: 1 1 180px; min-width: 120px; } .grid.large > [hidden] { display: none; }
+.ledger { margin-top: 10px; } .ledger summary { cursor: pointer; color: var(--gold); } .ledger p { margin: 4px 0; }
