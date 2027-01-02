@@ -3,6 +3,17 @@
   "latest": "4.4.0",
   "updates": [
     {
+      "version": "4.4.1",
+      "date": "2027-01-01",
+      "title": "Bots Calm Down: no more emergency talk about ordinary words, and companions protect you again",
+      "notes": [
+        "NO FALSE ALARMS: bots took ordinary talk, above all what the microphone had misheard, for a real emergency and told you to call somebody. They now tell the two apart far better",
+        "THEY LET IT GO: if a bot is not sure, it asks once. Say \"stop\", \"I never said that\" or simply talk about something else, and it is over",
+        "STILL THERE WHEN IT COUNTS: if somebody clearly says that they are in real trouble, bots still take it seriously",
+        "COMPANIONS PROTECT YOU AGAIN: with a glowcap or raw meat in your hand they left the creatures alone that were biting you, cave skitters above all. Now they fight whatever attacks you, unless you look at it and are clearly winning it over"
+      ]
+    },
+    {
       "version": "4.4.0",
       "date": "2027-01-01",
       "title": "Bots With Real Voices: ten natural voices that run on your own computer",
@@ -327,21 +338,21 @@
     }
   ],
   "release": {
-    "version": "4.4.0",
+    "version": "4.4.1",
     "files": {
       "setup": {
-        "bytes": 197760820,
-        "sha256": "40514d5f0ab89acb22f6841aacb6daad35c1fa838b518eb5420e03a9b7419b4e"
+        "bytes": 197897056,
+        "sha256": "e1f86e35195ae17f5abb434eed6fb0cd793e4a78b0817ffd9aa90c36b867913d"
       },
       "portable": {
-        "bytes": 186891240,
-        "sha256": "02e7182e6cfd7087059ea3278af73c7697adcc65a002f9ddcc0e608c6cbe3a1d"
+        "bytes": 187033278,
+        "sha256": "91994e69465caa66757714d89c872840e81aae764e2e287fa961daa6e0622ca5"
       },
       "android": {
-        "bytes": 41512647,
-        "sha256": "2a75608539c70f400f0be507696e179f720975562bb9bdb66f1ca17122f75e28"
+        "bytes": 41677755,
+        "sha256": "55d3ea0e94fb4cde73cb959ec056803d73a90f0111bcbf4876554dfef0153ee2"
       }
     },
-    "sign": "kIQ1Cv8upWoy1cq+OuEch+QaynkdUORkwGvaJmzq/LwmmIvrpqXRDc9iVaEMjmXhXFQYDZFbbwjXvHfPAT0DAfmnrchB7p74HEdO1XOISUHLab9LCODYuMlOmeCJoIwqyaXCyZjSrgJLGfekWltatNmCdFWxCwXVZGYdRPUUh8cRABtGLZOOc0cRxbRKshq5CGzG3hyl0/zCGit9yVU2wSTELjoDO5rKnfzBmHUvF+aLPz8xQHg4O8QVgMbo+lwsZQmaPSPhkKsnOgjoTdOXMXe1u+zfEGWv7koXOjZzyP4XGoV51vK5YfD6p+R3ZZuUeg2o5rd5AF06w0KUvp39oaXiOMzQt33gUtM8rcDy8KdMRg/vNAML6S3kdHzisQ8j4hZ1U2WyXvzb5zaOllqsl4dZqxJ3k278wxwbsN4fBcjosZOk292gvz1N3MvPJh4+wH6Xcx/zZds6cTQNzY9ZI1T5VAI9SYzm+SAn1mJDQtF5lirVOs6qvTZ5xs0dAtmn"
+    "sign": "VNDB30y9nTSI7b/rweMT/a/T/Tzp2SW930051AfzVuQ5NFcUIWbWVlySuY6YR0r5HkbzDDbGv1XDvH9yk8GKlYwkoVWqnBw0ATEW4ayazWe37GPYNDKFVi/t2IxD63sp8/mkctCs91Y8zUrRV0hMyO059ZTEh3Mu2yB1LaX1dpm2NdpNnFB6/U2DgFgvo2C61vqXTXBy9gYS4xELl2OlplRLJVg7qjnP+7fHVrw4GE/zCjbldkowWanAwpO/USxceOMhRKOg7A57npTziZlISfg3zGHO5X1hxGvW4qQCB9a4igxQi6KEN8UFis6yK+Swtl4LALZBbtRrDAsmi953Dh1gauhWzIhFYg5UjyV/fxlpmdzvS1lCtu8HCxgKLqg5oMgDn9u0daiJAl7OQFiDyhMPGhwohLlfVOGXa/aRkHAHF9Mf94olDdMllQtf/TWwlWg7OOQZxEMnjHDlodbI4kDS8iBiGHyDp1F4P4IQHzGMbOvmwtaP/ZelEzz1XsG5"
   }
 }
