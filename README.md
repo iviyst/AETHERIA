@@ -8,6 +8,10 @@ A free open-world fantasy survival game for the browser, Windows and Android.
 
 ![A town of the meadows](media/town-hearth.jpg)
 
+## New in 4.5 — Your Own Server
+
+A world can stay open on a Windows PC day and night, for up to 16 players, without anybody hosting it from inside the game. Unpack the server zip from the downloads, double-click `Start Server.bat` and answer a few questions. [How it works](https://iviyst.github.io/AETHERIA/wiki/#/guide/server)
+
 ## New in 4.2 — The Big Catch
 
 ![Twenty-one rods, no two alike](media/rods.jpg)

@@ -1,4 +1,4 @@
-// Aetheria web app service worker — v4.4.1
+// Aetheria web app service worker — v4.5.0
 // The build fills in the version and the file list (see tools/build.mjs).
 //
 // The page itself is network first, so a new version is picked up on the next
@@ -7,9 +7,9 @@
 // saved on the first visit, so the game also starts with no internet. The songs are
 // saved when they are first heard, and so are the files of the speech model (ears/) and the bots' voices (voices/),
 // in a cache of their own: they are large, and a new version of the game seldom changes them.
-const CACHE = 'aetheria-4.4.1';
+const CACHE = 'aetheria-4.5.0';
 const EARS = 'aetheria-ears';
-const FILES = ['./', 'manifest.webmanifest', "assets/chunk-2XS766P4.js", "assets/game-JJAYXLWH.js", "assets/main-BFIBDF74.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
+const FILES = ['./', 'manifest.webmanifest', "assets/chunk-5LQM7DS5.js", "assets/game-FLFJ3F75.js", "assets/main-D2QIARRH.js", "assets/sounds-67BF4444.bin", "assets/style.css"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();

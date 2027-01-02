@@ -197,6 +197,7 @@
     <div class="rule"></div>
     <div class="dl" id="dlBtns"></div>
     <p class="meta" style="margin-top:14px">Windows asks “are you sure?” because the game is unsigned — choose <i>More info → Run anyway</i>. The Android app installs over your old one and keeps your worlds. Prefer the browser? The web version offers to install itself as an app on everything except Android — on Android, use the APK.</p>
+    <p class="meta">The <b>server</b> keeps a world open for your friends when you are not playing. It runs on a Windows PC without a picture, for up to 16 players: <a href="wiki/#/guide/server">how to set it up</a>. To play, you need one of the other downloads or the browser.</p>
   </section>
 </main>
 
@@ -260,9 +261,9 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   fetch('updates.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
     document.getElementById('updList').innerHTML = (d.updates || []).map((u) => `<div class="upd"><h3>Version ${esc(u.version ?? u.v)}${u.title ? ` — ${esc(u.title)}` : ''}</h3><time>${esc(u.date)}</time><ul>${(u.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul></div>`).join('');
-    const buttons = (v) => { const base = `https://github.com/iviyst/AETHERIA/releases/download/v${v}`; document.getElementById('dlBtns').innerHTML = `<a class="btn" href="${base}/Aetheria-Setup-${v}.exe">Windows — Installer</a><a class="btn" href="${base}/Aetheria.exe">Windows — Portable</a><a class="btn" href="${base}/Aetheria.apk">Android — APK</a><p class="meta" style="width:100%">Version ${esc(v)}</p>`; };
+    const buttons = (v, server = !!d.server) => { const base = `https://github.com/iviyst/AETHERIA/releases/download/v${v}`; document.getElementById('dlBtns').innerHTML = `<a class="btn" href="${base}/Aetheria-Setup-${v}.exe">Windows — Installer</a><a class="btn" href="${base}/Aetheria.exe">Windows — Portable</a><a class="btn" href="${base}/Aetheria.apk">Android — APK</a>${server ? `<a class="btn" href="${base}/Aetheria-Server-${v}.zip">Windows — Server</a>` : ''}<p class="meta" style="width:100%">Version ${esc(v)}</p>`; };
     // the newest release that really has its files; the feed's number if GitHub cannot be asked
-    buttons(d.latest); fetch('https://api.github.com/repos/iviyst/AETHERIA/releases/latest').then((r) => r.ok ? r.json() : null).then((r) => { const v = r?.tag_name?.replace(/^v/, ''); if (v && /^[\d.]+$/.test(v) && r.assets.some((a) => a.name === `Aetheria-Setup-${v}.exe`)) buttons(v); }).catch(() => {});
+    buttons(d.latest); fetch('https://api.github.com/repos/iviyst/AETHERIA/releases/latest').then((r) => r.ok ? r.json() : null).then((r) => { const v = r?.tag_name?.replace(/^v/, ''); if (v && /^[\d.]+$/.test(v) && r.assets.some((a) => a.name === `Aetheria-Setup-${v}.exe`)) buttons(v, r.assets.some((a) => a.name === `Aetheria-Server-${v}.zip`)); }).catch(() => {});
   }).catch(() => { document.getElementById('updList').innerHTML = '<p class="meta">Could not load the updates feed.</p>'; });
 
   // ── live games + the world wire (same free brokers the game uses) ──

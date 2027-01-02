@@ -3,6 +3,20 @@
   "latest": "4.4.1",
   "updates": [
     {
+      "version": "4.5.0",
+      "date": "2027-01-02",
+      "title": "Your Own Server: a world that stays open when you are not playing",
+      "notes": [
+        "A SERVER FOR WINDOWS: a new download keeps a world open on a PC, day and night, for up to 16 players. No picture, no sound, no host standing in the world: only a small window to type in",
+        "EASY TO START: double-click one file and answer a few questions. Take one of your own worlds, and your character and companions come along. Your own copy stays as it is",
+        "EASY TO FIND: it shows in the online list and can also be joined with a code that stays the same, or directly at home",
+        "LOOKS AFTER ITSELF: it saves every minute, keeps copies of the last seven days, starts again if something breaks, and puts in new versions while nobody is playing",
+        "YOU ARE IN CHARGE: a password, all rules in plain words, and commands to talk to everybody, send somebody out or change a rule at once",
+        "WORLD BOSSES TOGETHER: when you play in somebody else's world, everybody now fights the same world boss, with its health at the top of the screen",
+        "NOTHING LOST WHEN YOU LEAVE: errands, friendships with villagers and your good or bad name now stay with you in other people's worlds"
+      ]
+    },
+    {
       "version": "4.4.1",
       "date": "2027-01-01",
       "title": "Bots Calm Down: no more emergency talk about ordinary words, and companions protect you again",
@@ -338,21 +352,27 @@
     }
   ],
   "release": {
-    "version": "4.4.1",
+    "version": "4.5.0",
     "files": {
       "setup": {
-        "bytes": 197897056,
-        "sha256": "e1f86e35195ae17f5abb434eed6fb0cd793e4a78b0817ffd9aa90c36b867913d"
+        "bytes": 197912179,
+        "sha256": "c15da453208312cdf26b2661bd477695982f5ce34af05c91ee84756972b505ba"
       },
       "portable": {
-        "bytes": 187033278,
-        "sha256": "91994e69465caa66757714d89c872840e81aae764e2e287fa961daa6e0622ca5"
+        "bytes": 187042231,
+        "sha256": "cacba32b91e1ba5edaf8e341d0ccd95cdc13200a63da5b075f05cd66b2183bd5"
       },
       "android": {
-        "bytes": 41677755,
-        "sha256": "55d3ea0e94fb4cde73cb959ec056803d73a90f0111bcbf4876554dfef0153ee2"
+        "bytes": 41685683,
+        "sha256": "4febf9a839a1b943699c1ce7fccd17d4ab3ef69885cf1efb4bd422fecf379c21"
       }
     },
-    "sign": "VNDB30y9nTSI7b/rweMT/a/T/Tzp2SW930051AfzVuQ5NFcUIWbWVlySuY6YR0r5HkbzDDbGv1XDvH9yk8GKlYwkoVWqnBw0ATEW4ayazWe37GPYNDKFVi/t2IxD63sp8/mkctCs91Y8zUrRV0hMyO059ZTEh3Mu2yB1LaX1dpm2NdpNnFB6/U2DgFgvo2C61vqXTXBy9gYS4xELl2OlplRLJVg7qjnP+7fHVrw4GE/zCjbldkowWanAwpO/USxceOMhRKOg7A57npTziZlISfg3zGHO5X1hxGvW4qQCB9a4igxQi6KEN8UFis6yK+Swtl4LALZBbtRrDAsmi953Dh1gauhWzIhFYg5UjyV/fxlpmdzvS1lCtu8HCxgKLqg5oMgDn9u0daiJAl7OQFiDyhMPGhwohLlfVOGXa/aRkHAHF9Mf94olDdMllQtf/TWwlWg7OOQZxEMnjHDlodbI4kDS8iBiGHyDp1F4P4IQHzGMbOvmwtaP/ZelEzz1XsG5"
+    "sign": "Zzafm0aU0NmwTqRhpMKOuzI3AxAWCDWRjJR2ktmnxjIV7KMysPVzPdVqnobfIN86Hw+htCy2WEzH8n5nTsOrz/gEXvyjdXta10e1WCUj89ffhLX9ECckHfNdgcRYhFKhiVAp4PoKYpp169mckU2U7AQfH9ucti2OrUyUKXVLW0BrwwrVK4jNtSK1jjbKweq59CClov3YRjSv/pw9y/1kCYP6vJsQfUi6WDkdqP/YzZBNQDn81X3nOSJQoUk/Ac7/GoonXJdOKXGcNbFR2uas+rQSAlhNzrlmYqK37aVYFo9QD4g7EgOQv+7B/sELNNbSEfEktTUD4bdYVSAClKD7cvLjtrseCHkw/EeC0T9zslpvaNZPSuP/pyG+zo5lGuj73YiWOHXzMifeHZeaJ4Byd8tfeyIeJU1QjhV0Y6mGMcUYplC/mvZqy19avcNJKDTxHvvAxXEStayOp/oONkQutBpMc6UB01p4vDPbauNYf1mu3aSDzzgTE4FGSKLJHcRu"
+  },
+  "server": {
+    "version": "4.5.0",
+    "bytes": 177272265,
+    "sha256": "75269f28f4266e8bb2058e47f2a21ee68346be29d6862068aaf08f6431ef982b",
+    "sign": "h0S9Z11kqXC8SbqhRY6bk0zmMOqGyXG74ofD0AdPaFka7w9J2rfHvfu3wKiidTYL/4fI4vaSlmj3JrCx+q6bi5NfeTLTZZ/3q/pCUHGZK4Q78qByW3lqQ2rl3LEFJMzJG6jPvypWWiYnqSJRd7GARvsmgPmKORbIEewtKI2Zv1MBr9mSe4P1NxjLKgzM3PdLdyxR6bO8VKVK7Dck7hQ2l0GlsOqSr6JKW4hWcmWPb+IGnouviDZSrymrD2YXM0frBF8PFbpdML8I876l/DDqeln2K/f52SsY+WkR0Ojj6d/EYk92t4d3oaL+qxorX5piyl3CVb+a2lM128P8fpaanpnn6ZiXcGdXhGZ69PMIbQKHKb294n5+Rdiuu5ATYFenFkt6JBA9/xwchWMA7d2skJQCPefvQcqhhecyGcIl10cAqeML2JSAd7PiTXRWe/22OvVBKRr48eNjEAxkdLvt7mQbVR+MHRTW9dv4GUoohhBh8Y61Q3zKcU2oJZhGcUDd"
   }
 }
